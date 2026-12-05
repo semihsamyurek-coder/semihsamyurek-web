@@ -46,6 +46,7 @@
             <nav class="hidden md:flex items-center gap-8 text-sm font-medium tracking-wide">
                 <a href="#eserler" class="text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-100 transition-colors">Eserler</a>
                 <a href="#yazilar" class="text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-100 transition-colors">Yazılar & Şiirler</a>
+                <a href="#soylesiler" class="text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-100 transition-colors">Söyleşiler</a>
                 <a href="#biyografi" class="text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-100 transition-colors">Biyografi</a>
                 <a href="#iletisim" class="text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-100 transition-colors">İletişim</a>
             </nav>
@@ -64,6 +65,7 @@
         <div id="mobile-menu" class="hidden md:hidden border-b border-stone-200 dark:border-stone-800 bg-stone-50 dark:bg-stone-950 px-6 py-4 flex flex-col gap-4 text-sm font-medium">
             <a href="#eserler" class="text-stone-600 dark:text-stone-400">Eserler</a>
             <a href="#yazilar" class="text-stone-600 dark:text-stone-400">Yazılar & Şiirler</a>
+            <a href="#soylesiler" class="text-stone-600 dark:text-stone-400">Söyleşiler</a>
             <a href="#biyografi" class="text-stone-600 dark:text-stone-400">Biyografi</a>
             <a href="#iletisim" class="text-stone-600 dark:text-stone-400">İletişim</a>
         </div>
@@ -100,7 +102,7 @@
             </div>
         </section>
 
-        <!-- Eserler Bölümü -->
+        <!-- Eserler Bölümü (Görselli Kitap Kartları) -->
         <section id="eserler" class="py-20 md:py-28 border-b border-stone-200 dark:border-stone-800/60">
             <div class="max-w-5xl mx-auto px-6">
                 <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
@@ -115,38 +117,60 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
                     <!-- Kitap 1: Göçen Kervanın Ardında -->
-                    <div class="group border border-stone-200 dark:border-stone-800 p-8 rounded-sm bg-stone-100/50 dark:bg-stone-900/30 hover:border-amber-700/50 transition-all flex flex-col justify-between">
-                        <div>
-                            <span class="text-xs font-sans text-amber-800 dark:text-amber-500 font-semibold tracking-wider uppercase">2026 &bull; Kitap</span>
-                            <h3 class="text-2xl font-bold mt-3 group-hover:text-amber-800 dark:group-hover:text-amber-500 transition-colors">Göçen Kervanın Ardında</h3>
-                            <p class="text-xs text-stone-500 italic mt-1 mb-4">Türk Kimliği ve Türkiye'nin İstikbâli Üzerine</p>
-                            <p class="text-stone-600 dark:text-stone-400 text-sm leading-relaxed font-sans mb-6">
-                                Türk milletinin tarih boyu süren yürüyüşü, modernleşme süreçlerindeki kırılmalar ve istikbale dair kurulan fikir köprüleri. Eser, geçmişin nostaljisine sığınmadan hakikatin sert yüzüyle yüzleşmeyi teklif eder.
-                            </p>
+                    <div class="group border border-stone-200 dark:border-stone-800 p-6 sm:p-8 rounded-sm bg-stone-100/50 dark:bg-stone-900/30 hover:border-amber-700/50 transition-all flex flex-col justify-between">
+                        <div class="flex flex-col sm:flex-row gap-6 mb-6">
+                            <div class="w-32 h-44 flex-shrink-0 mx-auto sm:mx-0 overflow-hidden rounded-sm shadow-md border border-stone-200 dark:border-stone-700 bg-stone-200 dark:bg-stone-800">
+                                <img src="https://img.kitapyurdu.com/v1/getImage/fn:11964250/wh:true/wi:300" alt="Göçen Kervanın Ardında" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex-1 text-center sm:text-left">
+                                <span class="text-xs font-sans text-amber-800 dark:text-amber-500 font-semibold tracking-wider uppercase">2026 &bull; Kitap</span>
+                                <h3 class="text-2xl font-bold mt-1 group-hover:text-amber-800 dark:group-hover:text-amber-500 transition-colors">Göçen Kervanın Ardında</h3>
+                                <p class="text-xs text-stone-500 italic mt-0.5 mb-3">Türk Kimliği ve Türkiye'nin İstikbâli Üzerine</p>
+                                <p class="text-stone-600 dark:text-stone-400 text-xs sm:text-sm leading-relaxed font-sans line-clamp-4">
+                                    Türk milletinin tarih boyu süren yürüyüşü, modernleşme süreçlerindeki kırılmalar ve istikbale dair kurulan fikir köprüleri.
+                                </p>
+                            </div>
                         </div>
                         <div class="pt-4 border-t border-stone-200 dark:border-stone-800 flex items-center justify-between">
                             <span class="text-xs text-stone-500 font-sans">Fabrik Kitap</span>
-                            <button onclick="openBookModal('kervan')" class="text-xs font-semibold uppercase tracking-wider text-stone-900 dark:text-stone-100 hover:text-amber-800 dark:hover:text-amber-500 inline-flex items-center gap-1">
-                                İncele <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-                            </button>
+                            <div class="flex items-center gap-3">
+                                <a href="https://www.kitapyurdu.com/kitap/gocen-kervanin-ardinda/748848.html" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 bg-amber-600 hover:bg-amber-700 text-white text-xs font-semibold rounded-sm transition-colors inline-flex items-center gap-1.5">
+                                    <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                                    <span>Satın Al</span>
+                                </a>
+                                <button onclick="openBookModal('kervan')" class="text-xs font-semibold uppercase tracking-wider text-stone-900 dark:text-stone-100 hover:text-amber-800 dark:hover:text-amber-500 inline-flex items-center gap-1">
+                                    Detay <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                                </button>
+                            </div>
                         </div>
                     </div>
 
                     <!-- Kitap 2: Türklerin Öteki Kaderi -->
-                    <div class="group border border-stone-200 dark:border-stone-800 p-8 rounded-sm bg-stone-100/50 dark:bg-stone-900/30 hover:border-amber-700/50 transition-all flex flex-col justify-between">
-                        <div>
-                            <span class="text-xs font-sans text-amber-800 dark:text-amber-500 font-semibold tracking-wider uppercase">2023 &bull; Kitap</span>
-                            <h3 class="text-2xl font-bold mt-3 group-hover:text-amber-800 dark:group-hover:text-amber-500 transition-colors">Türklerin Öteki Kaderi</h3>
-                            <p class="text-xs text-stone-500 italic mt-1 mb-4">Tarih, Hafıza ve Medeniyet</p>
-                            <p class="text-stone-600 dark:text-stone-400 text-sm leading-relaxed font-sans mb-6">
-                                Kader ile coğrafya arasındaki derin rabıtayı arayan bu eser, Doğu ile Batı arasında sıkışan değil; her iki dünyayı da kuşatabilecek bir idrakin imkanlarını sorgulamaktadır.
-                            </p>
+                    <div class="group border border-stone-200 dark:border-stone-800 p-6 sm:p-8 rounded-sm bg-stone-100/50 dark:bg-stone-900/30 hover:border-amber-700/50 transition-all flex flex-col justify-between">
+                        <div class="flex flex-col sm:flex-row gap-6 mb-6">
+                            <div class="w-32 h-44 flex-shrink-0 mx-auto sm:mx-0 overflow-hidden rounded-sm shadow-md border border-stone-200 dark:border-stone-700 bg-stone-200 dark:bg-stone-800">
+                                <img src="https://img.kitapyurdu.com/v1/getImage/fn:11728109/wh:true/wi:300" alt="Türklerin Öteki Kaderi" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex-1 text-center sm:text-left">
+                                <span class="text-xs font-sans text-amber-800 dark:text-amber-500 font-semibold tracking-wider uppercase">2023 &bull; Kitap</span>
+                                <h3 class="text-2xl font-bold mt-1 group-hover:text-amber-800 dark:group-hover:text-amber-500 transition-colors">Türklerin Öteki Kaderi</h3>
+                                <p class="text-xs text-stone-500 italic mt-0.5 mb-3">Tarih, Hafıza ve Medeniyet</p>
+                                <p class="text-stone-600 dark:text-stone-400 text-xs sm:text-sm leading-relaxed font-sans line-clamp-4">
+                                    Kader ile coğrafya arasındaki derin rabıtayı arayan bu eser, Doğu ile Batı arasında sıkışan değil; her iki dünyayı da kuşatabilecek bir idrakin imkanlarını sorgulamaktadır.
+                                </p>
+                            </div>
                         </div>
                         <div class="pt-4 border-t border-stone-200 dark:border-stone-800 flex items-center justify-between">
                             <span class="text-xs text-stone-500 font-sans">Fabrik Kitap</span>
-                            <button onclick="openBookModal('kader')" class="text-xs font-semibold uppercase tracking-wider text-stone-900 dark:text-stone-100 hover:text-amber-800 dark:hover:text-amber-500 inline-flex items-center gap-1">
-                                İncele <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-                            </button>
+                            <div class="flex items-center gap-3">
+                                <a href="https://www.kitapyurdu.com/kitap/turklerin-oteki-kaderi/647065.html" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 bg-amber-600 hover:bg-amber-700 text-white text-xs font-semibold rounded-sm transition-colors inline-flex items-center gap-1.5">
+                                    <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                                    <span>Satın Al</span>
+                                </a>
+                                <button onclick="openBookModal('kader')" class="text-xs font-semibold uppercase tracking-wider text-stone-900 dark:text-stone-100 hover:text-amber-800 dark:hover:text-amber-500 inline-flex items-center gap-1">
+                                    Detay <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                                </button>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -175,7 +199,7 @@
                         <div>
                             <div class="flex items-center justify-between text-xs text-stone-500 mb-3 font-sans">
                                 <span class="text-amber-800 dark:text-amber-500 font-medium uppercase">Şiir</span>
-                                <span>dikkat portal</span>
+                                <span>Aşkar Dergisi</span>
                             </div>
                             <h3 class="text-xl font-bold mb-3">Elma Bahçesi</h3>
                             <p class="whitespace-pre-line font-serif italic text-sm text-stone-600 dark:text-stone-400 leading-relaxed mb-6">
@@ -212,22 +236,78 @@ direrim bense bildiğim ne varsa&rdquo;
                         </button>
                     </article>
 
-                    <!-- Deneme: Kopuşun ve Devamlılığın Eşiğinde -->
+                    <!-- Deneme: Türk Bir Fikirdir (Ruhsatsız) -->
                     <article class="content-item deneme border border-stone-200 dark:border-stone-800 p-6 rounded-sm bg-stone-50 dark:bg-stone-900/50 flex flex-col justify-between">
                         <div>
                             <div class="flex items-center justify-between text-xs text-stone-500 mb-3 font-sans">
                                 <span class="text-amber-800 dark:text-amber-500 font-medium uppercase">Deneme</span>
-                                <span>Ruhsatsız Dergi</span>
+                                <span>ruhsatsiz.com</span>
                             </div>
-                            <h3 class="text-xl font-bold mb-3">Kopuşun ve Devamlılığın Eşiğinde</h3>
+                            <h3 class="text-xl font-bold mb-3">Türk Bir Fikirdir</h3>
                             <p class="font-sans text-sm text-stone-600 dark:text-stone-400 leading-relaxed mb-6">
-                                Tarih, geçmişte olup biten hadiselerin sıralı bir dökümü değildir. Bilakis, bugünün lisanında yaşayan diri bir hafızadır...
+                                Siyonist İsrail’in Gazze’ye yaşattığı zulmün bir anlaşma ile şimdilik durulduğu günlerdeyiz. Bu felaket; güçlü bir Siyonist devletin varlığı, diğer güçlü devletlerin cevaz vermesi ve bu ilişkiler ağını teminat altına alan bir uluslararası düzenin olmasıyla mümkündür. Saydığım üç koşulun da mevcut olduğunu tartışmamıza sanıyorum hâcet yok.
                             </p>
                         </div>
-                        <button onclick="readContent('kopus')" class="text-xs font-semibold uppercase tracking-wider text-stone-900 dark:text-stone-100 hover:text-amber-800 dark:hover:text-amber-500 inline-flex items-center gap-1 self-start">
-                            Tamamını Oku <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-                        </button>
+                        <a href="https://ruhsatsiz.com/turk-bir-fikirdir-semih-samyurek/" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold uppercase tracking-wider text-stone-900 dark:text-stone-100 hover:text-amber-800 dark:hover:text-amber-500 inline-flex items-center gap-1.5 self-start">
+                            <span>Ruhsatsız'da Oku</span>
+                            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                        </a>
                     </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Söyleşiler ve Konuşmalar Bölümü -->
+        <section id="soylesiler" class="py-20 md:py-28 border-b border-stone-200 dark:border-stone-800/60">
+            <div class="max-w-5xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+                    <div>
+                        <span class="text-xs uppercase font-sans tracking-widest text-amber-800 dark:text-amber-500 font-semibold">Görsel & İşitsel Kayıtlar</span>
+                        <h2 class="text-3xl md:text-4xl font-bold mt-2">Söyleşiler & Konuşmalar</h2>
+                    </div>
+                    <a href="https://youtube.com/@semihsamyurek" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold uppercase tracking-wider text-amber-800 dark:text-amber-500 hover:underline inline-flex items-center gap-1 mt-4 md:mt-0">
+                        Tüm Videoları Gör <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Söyleşi 1: Uğur Güzel ile Göçen Kervanın Ardında -->
+                    <div class="border border-stone-200 dark:border-stone-800 p-6 rounded-sm bg-stone-100/40 dark:bg-stone-900/30 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 text-xs text-amber-800 dark:text-amber-500 font-semibold mb-2">
+                                <i data-lucide="video" class="w-4 h-4"></i>
+                                <span>Söyleşi &bull; YouTube</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Göçen Kervanın Ardında: Türk Kimliği ve Türkiye'nin İstikbâli</h3>
+                            <p class="text-xs text-stone-500 italic mb-4">Uğur Güzel ile Nehir Söyleşi</p>
+                            <p class="text-sm text-stone-600 dark:text-stone-400 leading-relaxed mb-6 font-sans">
+                                Kitabın temel meseleleri, modernleşmenin yol açtığı kimlik kırılmaları ve Türk tefekkürünün bugünü üzerine geniş kapsamlı bir müzakere.
+                            </p>
+                        </div>
+                        <a href="https://youtube.com/@semihsamyurek" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-stone-900 dark:text-stone-100 hover:text-amber-800 dark:hover:text-amber-500">
+                            <span>YouTube'da İzle</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+
+                    <!-- Söyleşi 2: Panel & Edebi Tahlil -->
+                    <div class="border border-stone-200 dark:border-stone-800 p-6 rounded-sm bg-stone-100/40 dark:bg-stone-900/30 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 text-xs text-amber-800 dark:text-amber-500 font-semibold mb-2">
+                                <i data-lucide="mic" class="w-4 h-4"></i>
+                                <span>Panel & Tahlil &bull; YouTube</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Modern Türk Şiiri ve Fikir Hareketleri</h3>
+                            <p class="text-xs text-stone-500 italic mb-4">Şiir, Dil ve Tarih Oturumu</p>
+                            <p class="text-sm text-stone-600 dark:text-stone-400 leading-relaxed mb-6 font-sans">
+                                Şiirin hafıza ile olan münasebeti, gelenekten devralınan sesin bugünkü karşılıkları ve edebiyatın ontolojik zeminine dair tahliller.
+                            </p>
+                        </div>
+                        <a href="https://youtube.com/@semihsamyurek" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-stone-900 dark:text-stone-100 hover:text-amber-800 dark:hover:text-amber-500">
+                            <span>YouTube'da İzle</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -389,7 +469,7 @@ direrim bense bildiğim ne varsa&rdquo;
             });
         }
 
-        // Kitap Verileri (Satın Alma Linkleri Ekli)
+        // Kitap Verileri (Kitapyurdu Bağlantıları)
         const bookData = {
             kervan: {
                 title: "Göçen Kervanın Ardında",
@@ -550,13 +630,6 @@ yuvarlanıyor ne varsa ve ne yoksa şehirde
 ne yoksa kalabalık ediyor enkaz altında
 ne varsa görünmüyor kabalığın hızından
 oysa ben penceremden bakmayı severim`
-            },
-            kopus: {
-                title: "Kopuşun ve Devamlılığın Eşiğinde",
-                type: "Deneme",
-                content: `Tarih, geçmişte olup biten hadiselerin sıralı bir dökümü değildir. Bilakis, bugünün lisanında yaşayan, kelimelerin ve kavramların köklerine sinmiş diri bir hafızadır.
-
-Modern çağın en köklü açmazı, bu hafızayı bir yük addedip rafa kaldırma telaşıdır. Oysa kökü olmayan bir ağacın yaprak açamayacağı gibi, kendi tarihî sürekliliğini terk eden bir tefekkürün de ufuk inşa etmesi kabil değildir.`
             }
         };
 
@@ -605,6 +678,8 @@ ${data.content}
             if (e.target === rModal) closeReadModal();
         }
     </script>
+
+    <!-- Vercel Web Analytics -->
     <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
