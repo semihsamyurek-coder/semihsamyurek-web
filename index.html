@@ -204,6 +204,26 @@
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="content-grid">
+                    <!-- Şiir: Parias Düğümü -->
+                    <article class="content-item siir border border-stone-200 dark:border-stone-800 p-6 rounded-sm bg-stone-50 dark:bg-stone-900/50 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-stone-500 mb-3 font-sans">
+                                <span class="text-amber-800 dark:text-amber-500 font-medium uppercase" data-i18n="tag_poem">Şiir</span>
+                                <span>Semih Samyürek</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3" data-i18n="parias_title">Parias Düğümü</h3>
+                            <p class="whitespace-pre-line font-serif italic text-sm text-stone-600 dark:text-stone-400 leading-relaxed mb-6" data-i18n="parias_preview">
+&ldquo;sağınç sağanağından saklanılan sığınakta
+süngü rüzgarına hasrettir asbest soluyanlar
+abes vadisinde esirken uyanmışlar da
+punduna getirip girmişler geçitten içeri&rdquo;
+                            </p>
+                        </div>
+                        <button onclick="readContent('parias')" class="text-xs font-semibold uppercase tracking-wider text-stone-900 dark:text-stone-100 hover:text-amber-800 dark:hover:text-amber-500 inline-flex items-center gap-1 self-start">
+                            <span data-i18n="btn_read_all">Tamamını Oku</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5 rtl:rotate-180"></i>
+                        </button>
+                    </article>
+                    
                     <!-- Şiir 1: Elma Bahçesi -->
                     <article class="content-item siir border border-stone-200 dark:border-stone-800 p-6 rounded-sm bg-stone-50 dark:bg-stone-900/50 flex flex-col justify-between">
                         <div>
@@ -539,6 +559,8 @@ direrim bense bildiğim ne varsa&rdquo;
                 form_submit: "Mesajı Gönder",
                 form_success: "Mesajınız başarıyla iletildi.",
                 footer_copy: "© 2026 Semih Samyürek. Tüm hakları mahfuzdur."
+                parias_title: "Parias Düğümü",
+parias_preview: "sağınç sağanağından saklanılan sığınakta\nsüngü rüzgarına hasrettir asbest soluyanlar\nabes vadisinde esirken uyanmışlar da\npunduna getirip girmişler geçitten içeri”,
             },
             en: {
                 brand_name: "SEMİH SAMYÜREK",
@@ -613,6 +635,8 @@ direrim bense bildiğim ne varsa&rdquo;
                 form_submit: "Send Message",
                 form_success: "Your message has been sent successfully.",
                 footer_copy: "© 2026 Semih Samyürek. All rights reserved."
+                parias_title: "The Pariah Knot",
+parias_preview: "In the shelter veiled from the downpour of longing\nThose breathing asbestos yearn for the bayonet wind\nAwakened while captive in the vale of the absurd\nSeizing the chance they slipped past the gate",
             },
             ar: {
                 brand_name: "سميح صام يورك",
@@ -687,6 +711,8 @@ direrim bense bildiğim ne varsa&rdquo;
                 form_submit: "إرسال الرسالة",
                 form_success: "تم إرسال رسالتكم بنجاح.",
                 footer_copy: "© ٢٠٢٦ سميح صام يورك. جميع الحقوق محفوظة."
+                parias_title: "عقدة المنبوذ",
+parias_preview: "في الملاذ المحجوب عن وابل الشوق الدفين\nيحنّ مستنشقو الأسبستوس لريح السنان\nاستيقظوا وهم أسرى في وادي العبث\nفاغتنموا السانحة وانسلّوا عبر المضيق",
             }
         };
 
@@ -858,6 +884,84 @@ direrim bense bildiğim ne varsa&rdquo;
 
         // Metin Okuma Modalı
         const readData = {
+         parias: {
+           title: "Parias Düğümü",
+           type: "Şiir",
+           content: `sağınç sağanağından saklanılan sığınakta
+          süngü rüzgarına hasrettir asbest soluyanlar
+abes vadisinde esirken uyanmışlar da
+punduna getirip girmişler geçitten içeri
+
+sığıntı kuşunu aralarında bulamadım
+fişleme listelerinde adı sayılmamakta
+kokusunu duydum ki serdümen kıldım
+aman kuş böreği fırında kızartılmakta
+
+parias düğümü atılmış yakutî tutsaklara
+iyi olacak diyerek lehimlenmiş yaralar
+her ödeme gününde kanayan avuçlara
+sürekli sürülen avuntu merhemi ne fayda
+
+âdettir aşkla söylenir sığınakta türküler
+de ki kiramen kâtibîn eşlik etsin diye
+iki buçuk arşıncık adamın ameli gider
+şark bedesteninden gente nuova'nın midesine
+
+çocukken pıtraklar hiç eksik olmazdı paçamdan
+müşterek ve gayrinizami günler bitti artık
+fenike moru avlıyorum market raflarından
+ne kadar toprağa bağımlı o kadar özgür
+
+romantik zamanların körpe ve köhne inancı
+kaderime sıcak ve zengin bir ışık katıyor
+mağara ağzında parlayan bıçkın bir karartı
+gölgelerden kendine oyuncaklar icat ediyor
+
+kuşlara dinazor denmeliymiş artık ne garip
+literatüre bakarsan mezar yerimiz hazır
+mağrur bir sığıntılığa gebeymiş öcüm meğer
+ne kadar yeminine bağlı o kadar özgür
+
+silahlandım sanarak geçen bir ömre öykündüm
+aynı öyküyü aynı sonuç için yaşayarak
+boğazıma kaçan pergeli yutmadım kanadım
+kanımla çizdim çehremi karadım katilimi
+
+duyarım her atılan düğümün şaklamasını
+kırbaç gibi dünya vatandaşlarının sırtında
+kıyâm edenlerle terk-i terk edip yurdu yarânı
+uçarım sarı ovaların tuzlu şafağında
+
+dişliyoruz görünen hasmımızı oysa kavga
+kusurları paylaşamayanlar arasında mı
+vazgeçtim bu yüzden açık aramaktan insanda
+öğrendim körlerden savaşta aynaya bakmayı
+
+atalet veren şehir bir tuzak değilse nedir
+son hız dururuz ışıklarda vitrin camlarında
+bir acele kılarız cenaze namazlarını
+kaçan ölünün bizi kıskandıran vedasıyla
+
+kaçmak sığınağa yalan kovuğu ağızlardan
+x ray’den geçmeden giremezsin yeni dünyaya
+mevsukîyet ne ağır sözcük adı var kendi yok
+öyle bir dilemma ki çözebilene aşk olsun
+
+lâlezâra gelmedi sultan-ı zaman ey Nedim
+ne gece şenlikleri kaldı ne beyaz lâleler
+sen aşkla zevk-i sefa devri dedin ama bana
+akıllı ev aletlerinin faturası kaldı
+
+kulunç kıran gülüşüyle bir yiğit vardı üryan
+şeamet kovar büyü bozar ses verirdi feryâda
+yürrü yüreği Selânik! diyor ortak koşanlar
+oysa lâmekân değilim Türkiye âlem bana
+
+ufkî bakışlarla yürürken şehrin kıyısında
+ölümü gördüm dünya bankası raporlarında
+bize sunulan sıtma sana külhan bana bühtan
+yeğdir bundan Hakk bilir bir şiir söylemek bana`
+}, 
             elma: {
                 title: "Elma Bahçesi",
                 type: "Şiir",
