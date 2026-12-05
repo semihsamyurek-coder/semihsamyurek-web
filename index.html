@@ -1,29 +1,343 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semih Samyürek | Yazar & Şair</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        stone: {
+                            850: '#1c1917',
+                            950: '#0c0a09',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, .font-display { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100 transition-colors duration-300 min-h-screen flex flex-col antialiased selection:bg-amber-800 selection:text-white">
+
+    <!-- Header / Navigasyon -->
+    <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-stone-50/80 dark:bg-stone-950/80 border-b border-stone-200 dark:border-stone-800 transition-colors">
+        <div class="max-w-5xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="group">
+                <span class="font-display text-xl tracking-wider font-semibold block text-stone-900 dark:text-stone-100 group-hover:text-amber-800 dark:group-hover:text-amber-500 transition-colors">SEMİH SAMYÜREK</span>
+                <span class="text-[10px] tracking-widest uppercase text-stone-500 font-medium">Yazar & Şair</span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium tracking-wide">
+                <a href="#eserler" class="text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-100 transition-colors">Eserler</a>
+                <a href="#yazilar" class="text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-100 transition-colors">Yazılar & Şiirler</a>
+                <a href="#biyografi" class="text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-100 transition-colors">Biyografi</a>
+                <a href="#iletisim" class="text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-100 transition-colors">İletişim</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <button id="theme-toggle" class="p-2 rounded-full hover:bg-stone-200 dark:hover:bg-stone-800 text-stone-600 dark:text-stone-400 transition-colors" aria-label="Tema Değiştir">
+                    <i data-lucide="sun" id="sun-icon" class="w-5 h-5 hidden"></i>
+                    <i data-lucide="moon" id="moon-icon" class="w-5 h-5 hidden"></i>
+                </button>
+                <button id="mobile-menu-btn" class="md:hidden p-2 text-stone-600 dark:text-stone-400">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden border-b border-stone-200 dark:border-stone-800 bg-stone-50 dark:bg-stone-950 px-6 py-4 flex flex-col gap-4 text-sm font-medium">
+            <a href="#eserler" class="text-stone-600 dark:text-stone-400">Eserler</a>
+            <a href="#yazilar" class="text-stone-600 dark:text-stone-400">Yazılar & Şiirler</a>
+            <a href="#biyografi" class="text-stone-600 dark:text-stone-400">Biyografi</a>
+            <a href="#iletisim" class="text-stone-600 dark:text-stone-400">İletişim</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Hero (Giriş) Bölümü -->
+        <section class="relative pt-24 pb-20 md:pt-36 md:pb-28 border-b border-stone-200 dark:border-stone-800/60 overflow-hidden">
+            <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-stone-300 dark:border-stone-700 text-xs text-stone-600 dark:text-stone-400 mb-8 font-sans tracking-wide">
+                    <span>TEFEKKÜR &bull; TAHLİL &bull; TEŞEBBÜS</span>
+                </div>
+                
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-8 text-stone-900 dark:text-stone-100 leading-tight">
+                    Sözün, Hafızanın <br class="hidden sm:inline" />ve Tarihin İzinde
+                </h1>
+                
+                <p class="text-base md:text-lg text-stone-600 dark:text-stone-400 max-w-2xl mx-auto leading-relaxed mb-10 font-serif italic">
+                    &ldquo;Kelimelerin köklerine tutunarak zamanın akışına, tarihin kırılmalarına ve insanın kendi yurduyla kurduğu kadim bağa dair bir arayış.&rdquo;
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-xl mx-auto">
+                    <a href="#eserler" class="w-full sm:w-auto px-7 py-3 bg-stone-900 text-stone-100 dark:bg-stone-100 dark:text-stone-900 font-sans font-medium text-sm rounded-sm hover:bg-stone-800 dark:hover:bg-stone-200 transition-colors shadow-sm text-center">
+                        Kitapları İncele
+                    </a>
+                    <a href="#yazilar" class="w-full sm:w-auto px-7 py-3 border border-stone-300 dark:border-stone-700 text-stone-800 dark:text-stone-200 font-sans font-medium text-sm rounded-sm hover:bg-stone-100 dark:hover:bg-stone-900 transition-colors text-center">
+                        Yazıları ve Şiirleri Oku
+                    </a>
+                    <a href="https://youtube.com/@semihsamyurek" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-7 py-3 border border-amber-600/40 text-amber-500 font-sans font-medium text-sm rounded-sm hover:bg-amber-600/10 transition-colors inline-flex items-center justify-center gap-2.5">
+                        <svg class="w-4 h-4 fill-current flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        <span>YouTube Kanalı</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eserler Bölümü -->
+        <section id="eserler" class="py-20 md:py-28 border-b border-stone-200 dark:border-stone-800/60">
+            <div class="max-w-5xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+                    <div>
+                        <span class="text-xs uppercase font-sans tracking-widest text-amber-800 dark:text-amber-500 font-semibold">Bibliyografya</span>
+                        <h2 class="text-3xl md:text-4xl font-bold mt-2">Yayımlanmış Kitaplar</h2>
+                    </div>
+                    <p class="text-stone-500 text-sm mt-3 md:mt-0 font-serif italic max-w-xs">
+                        Tarih, devlet, hafıza ve tefekkür ekseninde vücut bulan çalışmalar.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <!-- Kitap 1: Göçen Kervanın Ardında -->
+                    <div class="group border border-stone-200 dark:border-stone-800 p-8 rounded-sm bg-stone-100/50 dark:bg-stone-900/30 hover:border-amber-700/50 transition-all flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-sans text-amber-800 dark:text-amber-500 font-semibold tracking-wider uppercase">2026 &bull; Kitap</span>
+                            <h3 class="text-2xl font-bold mt-3 group-hover:text-amber-800 dark:group-hover:text-amber-500 transition-colors">Göçen Kervanın Ardında</h3>
+                            <p class="text-xs text-stone-500 italic mt-1 mb-4">Türk Kimliği ve Türkiye'nin İstikbâli Üzerine</p>
+                            <p class="text-stone-600 dark:text-stone-400 text-sm leading-relaxed font-sans mb-6">
+                                Türk milletinin tarih boyu süren yürüyüşü, modernleşme süreçlerindeki kırılmalar ve istikbale dair kurulan fikir köprüleri. Eser, geçmişin nostaljisine sığınmadan hakikatin sert yüzüyle yüzleşmeyi teklif eder.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-stone-200 dark:border-stone-800 flex items-center justify-between">
+                            <span class="text-xs text-stone-500 font-sans">Fabrik Kitap</span>
+                            <button onclick="openBookModal('kervan')" class="text-xs font-semibold uppercase tracking-wider text-stone-900 dark:text-stone-100 hover:text-amber-800 dark:hover:text-amber-500 inline-flex items-center gap-1">
+                                İncele <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Kitap 2: Türklerin Öteki Kaderi -->
+                    <div class="group border border-stone-200 dark:border-stone-800 p-8 rounded-sm bg-stone-100/50 dark:bg-stone-900/30 hover:border-amber-700/50 transition-all flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-sans text-amber-800 dark:text-amber-500 font-semibold tracking-wider uppercase">2023 &bull; Kitap</span>
+                            <h3 class="text-2xl font-bold mt-3 group-hover:text-amber-800 dark:group-hover:text-amber-500 transition-colors">Türklerin Öteki Kaderi</h3>
+                            <p class="text-xs text-stone-500 italic mt-1 mb-4">Tarih, Hafıza ve Medeniyet</p>
+                            <p class="text-stone-600 dark:text-stone-400 text-sm leading-relaxed font-sans mb-6">
+                                Kader ile coğrafya arasındaki derin rabıtayı arayan bu eser, Doğu ile Batı arasında sıkışan değil; her iki dünyayı da kuşatabilecek bir idrakin imkanlarını sorgulamaktadır.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-stone-200 dark:border-stone-800 flex items-center justify-between">
+                            <span class="text-xs text-stone-500 font-sans">Fabrik Kitap</span>
+                            <button onclick="openBookModal('kader')" class="text-xs font-semibold uppercase tracking-wider text-stone-900 dark:text-stone-100 hover:text-amber-800 dark:hover:text-amber-500 inline-flex items-center gap-1">
+                                İncele <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Yazılar ve Şiirler Bölümü -->
+        <section id="yazilar" class="py-20 md:py-28 border-b border-stone-200 dark:border-stone-800/60 bg-stone-100/30 dark:bg-stone-900/10">
+            <div class="max-w-5xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                    <div>
+                        <span class="text-xs uppercase font-sans tracking-widest text-amber-800 dark:text-amber-500 font-semibold">Mecmualar & Metinler</span>
+                        <h2 class="text-3xl md:text-4xl font-bold mt-2">Yazılar & Şiirler</h2>
+                    </div>
+                    
+                    <div class="flex items-center gap-2 mt-6 md:mt-0 bg-stone-200/60 dark:bg-stone-800/60 p-1 rounded-sm text-xs font-sans">
+                        <button onclick="filterContent('all')" id="btn-all" class="filter-btn px-3 py-1.5 rounded-sm bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900">Tümü</button>
+                        <button onclick="filterContent('siir')" id="btn-siir" class="filter-btn px-3 py-1.5 rounded-sm text-stone-600 dark:text-stone-400">Şiirler</button>
+                        <button onclick="filterContent('deneme')" id="btn-deneme" class="filter-btn px-3 py-1.5 rounded-sm text-stone-600 dark:text-stone-400">Denemeler</button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="content-grid">
+                    <!-- Şiir 1: Elma Bahçesi -->
+                    <article class="content-item siir border border-stone-200 dark:border-stone-800 p-6 rounded-sm bg-stone-50 dark:bg-stone-900/50 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-stone-500 mb-3 font-sans">
+                                <span class="text-amber-800 dark:text-amber-500 font-medium uppercase">Şiir</span>
+                                <span>Aşkar Dergisi</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Elma Bahçesi</h3>
+                            <p class="whitespace-pre-line font-serif italic text-sm text-stone-600 dark:text-stone-400 leading-relaxed mb-6">
+&ldquo;didinip durdum gençliğim boyu
+diktiğim tohumu verdiğim suyu
+kıskanırdı güneş ve gece
+neylesin deveranı beyhude felekler
+dalardı onlar da bahçemi seyre&rdquo;
+                            </p>
+                        </div>
+                        <button onclick="readContent('elma')" class="text-xs font-semibold uppercase tracking-wider text-stone-900 dark:text-stone-100 hover:text-amber-800 dark:hover:text-amber-500 inline-flex items-center gap-1 self-start">
+                            Tamamını Oku <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                        </button>
+                    </article>
+
+                    <!-- Şiir 2: Arz-ı Gülhanede Bir Nümayiş -->
+                    <article class="content-item siir border border-stone-200 dark:border-stone-800 p-6 rounded-sm bg-stone-50 dark:bg-stone-900/50 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-stone-500 mb-3 font-sans">
+                                <span class="text-amber-800 dark:text-amber-500 font-medium uppercase">Şiir</span>
+                                <span>Aşkar &bull; Sayı 70 (2024)</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Arz-ı Gülhanede Bir Nümayiş</h3>
+                            <p class="whitespace-pre-line font-serif italic text-sm text-stone-600 dark:text-stone-400 leading-relaxed mb-6">
+&ldquo;yomsuz habercinin biriyim ben
+kafataslarından tüten kor ateşin habercisi
+olmadım şehri tavaf eden wokee'lerden
+düşer onlar sokağa sağanak gibi
+direrim bense bildiğim ne varsa&rdquo;
+                            </p>
+                        </div>
+                        <button onclick="readContent('numayis')" class="text-xs font-semibold uppercase tracking-wider text-stone-900 dark:text-stone-100 hover:text-amber-800 dark:hover:text-amber-500 inline-flex items-center gap-1 self-start">
+                            Tamamını Oku <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                        </button>
+                    </article>
+
+                    <!-- Deneme: Kopuşun ve Devamlılığın Eşiğinde -->
+                    <article class="content-item deneme border border-stone-200 dark:border-stone-800 p-6 rounded-sm bg-stone-50 dark:bg-stone-900/50 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-stone-500 mb-3 font-sans">
+                                <span class="text-amber-800 dark:text-amber-500 font-medium uppercase">Deneme</span>
+                                <span>Ruhsatsız Dergi</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Kopuşun ve Devamlılığın Eşiğinde</h3>
+                            <p class="font-sans text-sm text-stone-600 dark:text-stone-400 leading-relaxed mb-6">
+                                Tarih, geçmişte olup biten hadiselerin sıralı bir dökümü değildir. Bilakis, bugünün lisanında yaşayan diri bir hafızadır...
+                            </p>
+                        </div>
+                        <button onclick="readContent('kopus')" class="text-xs font-semibold uppercase tracking-wider text-stone-900 dark:text-stone-100 hover:text-amber-800 dark:hover:text-amber-500 inline-flex items-center gap-1 self-start">
+                            Tamamını Oku <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Biyografi Bölümü (IMG_5784.jpeg) -->
+        <section id="biyografi" class="py-20 md:py-28 border-b border-stone-200 dark:border-stone-800/60">
+            <div class="max-w-4xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row gap-12 items-center">
+                    <div class="w-48 h-48 md:w-56 md:h-56 rounded-full overflow-hidden border-2 border-stone-300 dark:border-stone-700 shadow-lg mx-auto flex-shrink-0">
+                        <img src="IMG_5784.jpeg" alt="Semih Samyürek" class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="space-y-4 text-center md:text-left">
+                        <span class="text-xs uppercase font-sans tracking-widest text-amber-800 dark:text-amber-500 font-semibold">Biyografi</span>
+                        <h2 class="text-3xl font-bold">Semih Samyürek</h2>
+                        <p class="text-sm md:text-base text-stone-600 dark:text-stone-300 leading-relaxed">
+                            Şiir ve denemelerinde Türkçe'nin kadim sesini, klasik biçim ve ahenk unsurlarını modern idrak ile buluşturma gayesini güder. Eserlerinde tarih felsefesi, Doğu-Batı gerilimi, devlet düşüncesi ve hafıza meseleleri temel izlekler olarak öne çıkar.
+                        </p>
+                        <p class="text-sm md:text-base text-stone-600 dark:text-stone-300 leading-relaxed">
+                            Yazı ve şiirleri Aşkar, Ruhsatsız ve muhtelif fikir mecralarında neşredilmiştir. Yayımlanmış iki telif eseri bulunmakta olup, fikrî ve edebî çalışmalarını sürdürmektedir.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- İletişim Bölümü -->
+        <section id="iletisim" class="py-20 md:py-28">
+            <div class="max-w-2xl mx-auto px-6 text-center">
+                <span class="text-xs uppercase font-sans tracking-widest text-amber-800 dark:text-amber-500 font-semibold">Rabıta</span>
+                <h2 class="text-3xl font-bold mt-2 mb-4">İletişime Geçin</h2>
+                <p class="text-stone-500 text-sm mb-10 font-serif italic">
+                    Görüş, sual veya müşterek mesailer için doğrudan mesaj gönderebilirsiniz.
+                </p>
+
+                <form onsubmit="handleContact(event)" class="space-y-4 text-left">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-stone-500 mb-1">İsim & Soyisim</label>
+                        <input type="text" required class="w-full px-4 py-2.5 rounded-sm bg-stone-100 dark:bg-stone-900 border border-stone-300 dark:border-stone-800 focus:outline-none focus:border-amber-700 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-stone-500 mb-1">E-Posta Adresi</label>
+                        <input type="email" required class="w-full px-4 py-2.5 rounded-sm bg-stone-100 dark:bg-stone-900 border border-stone-300 dark:border-stone-800 focus:outline-none focus:border-amber-700 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-stone-500 mb-1">Mesajınız</label>
+                        <textarea rows="4" required class="w-full px-4 py-2.5 rounded-sm bg-stone-100 dark:bg-stone-900 border border-stone-300 dark:border-stone-800 focus:outline-none focus:border-amber-700 text-sm"></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-3 bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900 font-sans font-semibold text-xs uppercase tracking-wider rounded-sm hover:bg-stone-800 dark:hover:bg-stone-200 transition-colors">
+                        Mesajı Gönder
+                    </button>
+                    <div id="form-status" class="hidden text-center text-xs text-amber-700 dark:text-amber-500 pt-2 font-medium">
+                        Mesajınız başarıyla iletildi.
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-stone-200 dark:border-stone-800 py-8 bg-stone-50 dark:bg-stone-950 text-xs text-stone-500">
+        <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 Semih Samyürek. Tüm hakları mahfuzdur.</p>
+            <div class="flex items-center gap-6">
+                <a href="https://x.com/semihsamyurek" target="_blank" rel="noopener noreferrer" class="hover:text-stone-900 dark:hover:text-stone-100">X (Twitter)</a>
+                <a href="https://youtube.com/@semihsamyurek" target="_blank" rel="noopener noreferrer" class="hover:text-stone-900 dark:hover:text-stone-100">YouTube</a>
+                <a href="https://instagram.com/samyureksemih" target="_blank" rel="noopener noreferrer" class="hover:text-stone-900 dark:hover:text-stone-100">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Kitap Detay Modalı -->
+    <div id="book-modal" class="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm hidden items-center justify-center p-4">
+        <div class="bg-stone-50 dark:bg-stone-900 border border-stone-300 dark:border-stone-800 max-w-lg w-full p-8 rounded-sm shadow-2xl relative">
+            <button onclick="closeBookModal()" class="absolute top-4 right-4 text-stone-400 hover:text-stone-900 dark:hover:text-stone-100">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <div id="modal-book-content"></div>
+        </div>
+    </div>
+
+    <!-- Metin Okuma Modalı -->
+    <div id="read-modal" class="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm hidden items-center justify-center p-4">
+        <div class="bg-stone-50 dark:bg-stone-900 border border-stone-300 dark:border-stone-800 max-w-2xl w-full p-8 rounded-sm shadow-2xl relative max-h-[85vh] flex flex-col">
+            <button onclick="closeReadModal()" class="absolute top-4 right-4 text-stone-400 hover:text-stone-900 dark:hover:text-stone-100">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <div id="modal-read-content" class="overflow-y-auto pr-2"></div>
+        </div>
+    </div>
+
     <!-- JavaScript Mantığı -->
     <script>
         lucide.createIcons();
 
         // Karanlık / Aydınlık Tema Kontrolü
         const themeToggleBtn = document.getElementById('theme-toggle');
-        const mobileThemeToggleBtn = document.getElementById('mobile-theme-toggle');
         const sunIcon = document.getElementById('sun-icon');
         const moonIcon = document.getElementById('moon-icon');
-        const mobileSunIcon = document.getElementById('mobile-sun-icon');
-        const mobileMoonIcon = document.getElementById('mobile-moon-icon');
 
         function updateTheme(isDark) {
             if (isDark) {
                 document.documentElement.classList.add('dark');
                 if (sunIcon) sunIcon.classList.remove('hidden');
                 if (moonIcon) moonIcon.classList.add('hidden');
-                if (mobileSunIcon) mobileSunIcon.classList.remove('hidden');
-                if (mobileMoonIcon) mobileMoonIcon.classList.add('hidden');
                 localStorage.setItem('theme', 'dark');
             } else {
                 document.documentElement.classList.remove('dark');
                 if (sunIcon) sunIcon.classList.add('hidden');
                 if (moonIcon) moonIcon.classList.remove('hidden');
-                if (mobileSunIcon) mobileSunIcon.classList.remove('hidden');
-                if (mobileMoonIcon) mobileMoonIcon.classList.remove('hidden');
                 localStorage.setItem('theme', 'light');
             }
         }
@@ -42,7 +356,6 @@
         }
 
         if (themeToggleBtn) themeToggleBtn.addEventListener('click', toggleTheme);
-        if (mobileThemeToggleBtn) mobileThemeToggleBtn.addEventListener('click', toggleTheme);
 
         // Mobil Menü
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
@@ -134,7 +447,7 @@
             modal.classList.remove('flex');
         }
 
-        // Metin Okuma Modalı (Kıtalar Bozulmaz)
+        // Metin Okuma Modalı
         const readData = {
             elma: {
                 title: "Elma Bahçesi",
@@ -173,25 +486,77 @@ fakat niçin kazandığım para yetmiyordu taş basmama bağrıma?
 başıma dikilen heykeldi sığınmak istemiştim ona bombalar yağarken
 fakat taştandı ve soğuktu`
             },
+            numayis: {
+                title: "Arz-ı Gülhanede Bir Nümayiş",
+                type: "Şiir &bull; Aşkar Dergisi (Sayı 70, 2024)",
+                content: `yomsuz habercinin biriyim ben
+kafataslarından tüten kor ateşin habercisi
+olmadım şehri tavaf eden wokee'lerden
+düşer onlar sokağa sağanak gibi
+direrim bense bildiğim ne varsa
+
+battı Hitler, Sovyetler ve Mussolini
+biraz küflenmiş tereyağı kaldı geriye
+sevgilim terazi sevgilim kurşun
+sevgilim atmış Üsküdar'a bir kulaç
+boylamış onlar boğazın dibini biçare
+saçların parmaklarımın arasında
+sarkıtarak başımı inlemelerinin üzerine
+dinliyorum muammanı usul usul
+
+wokee'lerden değil şehri gezenlerden değil
+yomsuz bir haberci
+sözlerim kalp keser
+görünmem kimseye yoldaşı kılığında
+yüreğimde hile değil direniş taşırım
+
+yüzlerinden kara kirler akan karayüzlüler
+bastırır sesini mavinin ve beyazın
+tutar yakamızdan bırakmaz bir türlü
+nümayişte geri kalmış aksak adamın
+vidalar monte edilen yalnızlığına
+pensemiş elleriyle karşı durması gibi
+kızıl soluklar alıyorum
+direcenler yontuyorum
+bitmeyecek mi benzimdeki yara?
+
+paydos zili çalar her akşam
+ezandan çok duyarım onu
+ve evimin eşiğinde serili
+nenemden kalma ulamaya baktıkça
+kulaklarımda tekrar tekrar
+paydos zili zili zili
+
+bal sürdüm ciğerime beyazlaya
+yaka söktüm vaktidir guslün
+kendime bir isim vuracağım
+puslu havada beni punduna getireni de
+mezcedip şehvetle yâ Rab
+sevgilim çare sevgilim ilticagâh
+bu kaymak tutmaz arz-ı gülhanede
+
+hicretimi ördüm gütmeye
+Orestes'in dağına
+çıkınımda çöreklerle
+düşmanın balistiği altında
+geri çekilen komutan
+alında ter, titreme ve sıkılmış dişlerle
+bir başına yücelemez insan
+ki akan saf sudan içtim
+içtiğim suyla bezendim
+eski bir tadı arar gibi
+
+yuvarlanıyor ne varsa ve ne yoksa şehirde
+ne yoksa kalabalık ediyor enkaz altında
+ne varsa görünmüyor kabalığın hızından
+oysa ben penceremden bakmayı severim`
+            },
             kopus: {
                 title: "Kopuşun ve Devamlılığın Eşiğinde",
                 type: "Deneme",
                 content: `Tarih, geçmişte olup biten hadiselerin sıralı bir dökümü değildir. Bilakis, bugünün lisanında yaşayan, kelimelerin ve kavramların köklerine sinmiş diri bir hafızadır.
 
 Modern çağın en köklü açmazı, bu hafızayı bir yük addedip rafa kaldırma telaşıdır. Oysa kökü olmayan bir ağacın yaprak açamayacağı gibi, kendi tarihî sürekliliğini terk eden bir tefekkürün de ufuk inşa etmesi kabil değildir.`
-            },
-            kin: {
-                title: "Kın ve Kefen",
-                type: "Şiir",
-                content: `Bir namlu soğurken ayaz içinde,
-Kelimeler ağırlaşır defterde.
-Miras bırakılan öfke biçiminde,
-Gözlerimiz asılı kalır yerde.
-
-Kınında durmayan kılıcın hükmü,
-Gecenin bağrında yankı bulurken,
-Taşırız omuzda bu kadim yükü,
-Vakit tamam olup sabah olurken.`
             }
         };
 
@@ -240,3 +605,5 @@ ${data.content}
             if (e.target === rModal) closeReadModal();
         }
     </script>
+</body>
+</html>
