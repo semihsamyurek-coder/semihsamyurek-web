@@ -65,6 +65,14 @@
             background-color: #b45309;
             color: #ffffff;
         }
+        /* Selçuklu Geometrik Doku Katmanı */
+        .selcuklu-pattern {
+            background-color: transparent;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23b45309' stroke-width='0.6' stroke-opacity='0.08'%3E%3Cpath d='M40 0 L80 40 L40 80 L0 40 Z'/%3E%3Cpath d='M40 10 L70 40 L40 70 L10 40 Z'/%3E%3Crect x='15' y='15' width='50' height='50'/%3E%3Cpath d='M0 0 L80 80'/%3E%3Cpath d='M80 0 L0 80'/%3E%3Cpolygon points='40,22 46,34 58,40 46,46 40,58 34,46 22,40 34,34'/%3E%3C/g%3E%3C/svg%3E");
+        }
+        html.dark .selcuklu-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23d97706' stroke-width='0.6' stroke-opacity='0.05'%3E%3Cpath d='M40 0 L80 40 L40 80 L0 40 Z'/%3E%3Cpath d='M40 10 L70 40 L40 70 L10 40 Z'/%3E%3Crect x='15' y='15' width='50' height='50'/%3E%3Cpath d='M0 0 L80 80'/%3E%3Cpath d='M80 0 L0 80'/%3E%3Cpolygon points='40,22 46,34 58,40 46,46 40,58 34,46 22,40 34,34'/%3E%3C/g%3E%3C/svg%3E");
+        }
     </style>
 </head>
 <body class="bg-stone-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100 transition-colors duration-300 min-h-screen flex flex-col antialiased selection:bg-amber-800 selection:text-white">
