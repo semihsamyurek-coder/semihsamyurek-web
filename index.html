@@ -510,9 +510,18 @@ başlardım yataklarında devriyeme...&rdquo;
                 buyUrl: ""
             }
         };
-        function openBookModal(key) {
+                function openBookModal(key) {
             const data = bookData[key];
+            if (!data) return;
             const container = document.getElementById('modal-book-content');
+            
+            const buyButtonHtml = data.buyUrl ? `
+                <a href="${data.buyUrl}" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-4 bg-amber-600 hover:bg-amber-700 text-white text-xs uppercase tracking-wider font-semibold rounded-sm text-center transition-colors flex items-center justify-center gap-2">
+                    <svg class="w-4 h-4 fill-none stroke-current" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+                    <span>Satın Al</span>
+                </a>
+            ` : '';
+
             container.innerHTML = `
                 <span class="text-xs font-sans text-amber-700 dark:text-amber-500 font-semibold uppercase tracking-wider">${data.date} &bull; Kitap</span>
                 <h3 class="font-display text-2xl font-bold text-stone-900 dark:text-stone-100 mt-1">${data.title}</h3>
@@ -523,8 +532,9 @@ başlardım yataklarında devriyeme...&rdquo;
                         ${data.features.map(f => `<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-amber-600 rounded-full"></span>${f}</li>`).join('')}
                     </ul>
                 </div>
-                <div class="flex gap-3">
-                    <button onclick="closeBookModal()" class="w-full py-2.5 bg-stone-900 dark:bg-stone-100 text-white dark:text-stone-900 text-xs uppercase tracking-wider font-semibold rounded-sm">Kapat</button>
+                <div class="flex items-center gap-3">
+                    ${buyButtonHtml}
+                    <button onclick="closeBookModal()" class="${data.buyUrl ? 'w-28' : 'w-full'} py-2.5 bg-stone-900 dark:bg-stone-100 text-white dark:text-stone-900 text-xs uppercase tracking-wider font-semibold rounded-sm transition-colors">Kapat</button>
                 </div>
             `;
             const modal = document.getElementById('book-modal');
