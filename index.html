@@ -51,6 +51,20 @@
         h1, h2, h3, h4, .font-display { font-family: 'Playfair Display', serif; }
         [dir="rtl"] body { font-family: 'Amiri', serif; }
         [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4, [dir="rtl"] .font-display { font-family: 'Amiri', serif; }
+        /* Gece modunda amber/kehribar vurguları ve kenarlıkları daha net ve sıcak yapar */
+        html.dark .text-amber-500 {
+            color: #f59e0b !important;
+        }
+        html.dark .text-amber-400 {
+            color: #fbbf24 !important;
+        }
+        html.dark .border-amber-600\/30 {
+            border-color: rgba(245, 158, 11, 0.4) !important;
+        }
+        html.dark ::selection {
+            background-color: #b45309;
+            color: #ffffff;
+        }
     </style>
 </head>
 <body class="bg-stone-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100 transition-colors duration-300 min-h-screen flex flex-col antialiased selection:bg-amber-800 selection:text-white">
