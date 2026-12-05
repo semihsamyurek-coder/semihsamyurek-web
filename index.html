@@ -637,16 +637,17 @@ Vakit tamam olup sabah olurken.`
             }
         };
 
-        function readContent(key) {
+                function readContent(key) {
             const data = readData[key];
+            if (!data) return;
             const container = document.getElementById('modal-read-content');
             container.innerHTML = `
                 <div class="mb-4">
                     <span class="text-xs uppercase font-sans text-amber-700 dark:text-amber-500 font-semibold tracking-wider">${data.type}</span>
                     <h3 class="font-display text-2xl font-bold text-stone-900 dark:text-stone-100 mt-1">${data.title}</h3>
                 </div>
-                <div class="text-stone-700 dark:text-stone-300 text-sm md:text-base leading-relaxed border-t border-stone-200 dark:border-stone-800 pt-6">
-                    ${data.content}
+                <div class="text-stone-700 dark:text-stone-300 text-sm md:text-base leading-relaxed border-t border-stone-200 dark:border-stone-800 pt-6 whitespace-pre-line font-serif">
+${data.content}
                 </div>
             `;
             const modal = document.getElementById('read-modal');
