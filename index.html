@@ -1329,6 +1329,43 @@ ${data.content}
             if (e.target === bModal) closeBookModal();
             if (e.target === rModal) closeReadModal();
         }
+        let activePoemKey = null;
+
+        // Okuma modalı fonksiyonunu güncelliyoruz (aktif şiiri yakalamak için)
+        const originalReadContent = readContent;
+        readContent = function(key) {
+            activePoemKey = key;
+            originalReadContent(key);
+            lucide.createIcons();
+        };
+
+        // Şiir Metnini Panoya Kopyalama
+        function copyPoemText() {
+            if (!activePoemKey || !readData[activePoemKey]) return;
+            const data = readData[activePoemKey];
+            const textToCopy = `${data.title}\nSemih Samyürek\n\n${data.content}\n\nhttps://semihsamyurek.vercel.app`;
+            
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                const toast = document.getElementById('copy-toast');
+                toast.classList.remove('hidden');
+                setTimeout(() => toast.classList.add('hidden'), 2500);
+            });
+        }
+
+        // Web Paylaşım API'si
+        function sharePoem() {
+            if (!activePoemKey || !readData[activePoemKey]) return;
+            const data = readData[activePoemKey];
+            if (navigator.share) {
+                navigator.share({
+                    title: data.title + " - Semih Samyürek",
+                    text: `${data.title} şiirinden dizeler:\n\n`,
+                    url: window.location.href,
+                }).catch(() => {});
+            } else {
+                copyPoemText();
+            }
+        }
     </script>
 
     <!-- Vercel Web Analytics -->
