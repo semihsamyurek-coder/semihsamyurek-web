@@ -492,23 +492,24 @@ başlardım yataklarında devriyeme...&rdquo;
         }
 
         // Kitap Modalı Verileri
-        const bookData = {
+                const bookData = {
             kervan: {
                 title: "Göçen Kervanın Ardında",
                 subtitle: "Türk Kimliği ve Türkiye'nin İstikbâli Üzerine",
                 date: "2026",
                 desc: "Türk milletinin tarih boyu süren yürüyüşü, modernleşme süreçlerindeki kırılmalar ve istikbale dair kurulan fikir köprüleri. Eser, geçmişin nostaljisine sığınmadan hakikatin sert yüzüyle yüzleşmeyi teklif eder.",
-                features: ["Fikir & Sosyoloji", "Genişletilmiş 1. Baskı", "Dizin ve Kaynakça İlavesi"]
+                features: ["Fikir & Sosyoloji", "Genişletilmiş 1. Baskı", "Dizin ve Kaynakça İlavesi"],
+                buyUrl: "https://www.kitapyurdu.com/kitap/gocen-kervanin-ardinda/748848.html"
             },
             kader: {
                 title: "Türklerin Öteki Kaderi",
                 subtitle: "Tarih, Hafıza ve Medeniyet",
                 date: "2023",
                 desc: "Kader ile coğrafya arasındaki derin rabıtayı arayan bu eser, Doğu ile Batı arasında sıkışan değil; her iki dünyayı da kuşatabilecek bir idrakin imkanlarını sorgulamaktadır.",
-                features: ["Tarih Felsefesi", "Kritik Değerlendirmeler"]
+                features: ["Tarih Felsefesi", "Kritik Değerlendirmeler"],
+                buyUrl: ""
             }
         };
-
         function openBookModal(key) {
             const data = bookData[key];
             const container = document.getElementById('modal-book-content');
