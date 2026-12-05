@@ -247,6 +247,26 @@ punduna getirip girmişler geçitten içeri&rdquo;
                         </button>
                     </article>
 
+                    <!-- Şiir: Yalavaç Kadın -->
+                    <article class="content-item siir border border-stone-200 dark:border-stone-800 p-6 rounded-sm bg-stone-50 dark:bg-stone-900/50 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-stone-500 mb-3 font-sans">
+                                <span class="text-amber-800 dark:text-amber-500 font-medium uppercase" data-i18n="tag_poem">Şiir</span>
+                                <span>Semih Samyürek</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3" data-i18n="yalavac_title">Yalavaç Kadın</h3>
+                            <p class="whitespace-pre-line font-serif italic text-sm text-stone-600 dark:text-stone-400 leading-relaxed mb-6" data-i18n="yalavac_preview">
+&ldquo;Mütemadiyen, vazifeleri için aydınlar
+yalavaç kadından bahseder, o acar gelin 
+muştular bize, dili ap arı bal dili dülger
+yeşerecek şehirlerini, altında kalan ölülerin&rdquo;
+                            </p>
+                        </div>
+                        <button onclick="readContent('yalavac')" class="text-xs font-semibold uppercase tracking-wider text-stone-900 dark:text-stone-100 hover:text-amber-800 dark:hover:text-amber-500 inline-flex items-center gap-1 self-start">
+                            <span data-i18n="btn_read_all">Tamamını Oku</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5 rtl:rotate-180"></i>
+                        </button>
+                    </article>
+                    
                     <!-- Şiir 2: Elma Bahçesi -->
                     <article class="content-item siir border border-stone-200 dark:border-stone-800 p-6 rounded-sm bg-stone-50 dark:bg-stone-900/50 flex flex-col justify-between">
                         <div>
@@ -590,6 +610,8 @@ direrim bense bildiğim ne varsa&rdquo;
                 form_submit: "Mesajı Gönder",
                 form_success: "Mesajınız iletildi.",
                 footer_copy: "© 2026 Semih Samyürek. Tüm hakları mahfuzdur."
+                yalavac_title: "Yalavaç Kadın",
+                yalavac_preview: "Mütemadiyen, vazifeleri için aydınlar\nyalavaç kadından bahseder, o acar gelin \nmuştular bize, dili ap arı bal dili dülger\nyeşerecek şehirlerini, altında kalan ölülerin",
             },
             en: {
                 brand_name: "SEMİH SAMYÜREK",
@@ -666,6 +688,8 @@ direrim bense bildiğim ne varsa&rdquo;
                 form_submit: "Send Message",
                 form_success: "Your message has been sent successfully.",
                 footer_copy: "© 2026 Semih Samyürek. All rights reserved."
+            yalavac_title: "The Prophetess",
+                yalavac_preview: "Incessantly, for their duties, the intellectuals\nSpeak of the prophetess, that bold bride\nHeralding to us, her tongue pure honey, crafted fine,\nThe reviving cities over the dead left beneath",
             },
             ar: {
                 brand_name: "سميح صام يورك",
@@ -742,6 +766,8 @@ direrim bense bildiğim ne varsa&rdquo;
                 form_submit: "إرسال الرسالة",
                 form_success: "تم إرسال رسالتكم بنجاح.",
                 footer_copy: "© ٢٠٢٦ سميح صام يورك. جميع الحقوق محفوظة."
+                yalavac_title: "المرأة النبية",
+                yalavac_preview: "دأب المثقفون باسم واجباتهم\nعلى الحديث عن المرأة النبية، تلك العروس الجسورة\nتبشرنا، ولسانها عسل مصفى وبيان متقن\nبمدن ستزهر فوق رفات من قضوا تحت الركام",
             }
         };
 
@@ -926,6 +952,34 @@ direrim bense bildiğim ne varsa&rdquo;
 
         // Metin Okuma Modalı
         const readData = {
+            yalavac: {
+                title: "Yalavaç Kadın",
+                type: "Şiir",
+                content: `Mütemadiyen, vazifeleri için aydınlar
+yalavaç kadından bahseder, o acar gelin 
+muştular bize, dili ap arı bal dili dülger
+yeşerecek şehirlerini, altında kalan ölülerin
+
+damladıkları zaman, yağlı makamlara
+şu medenî misyonerler, sürüngen ve tecimen 
+niyet ederler, napolyon'a uymaya
+bir ayet gibi, eslemeden kabul edilen
+
+laf ebesi aydınlar, düşülmüş bela düdenine
+bir vakit doyumsuz, şimdiyse semirgin ve iri
+tek işleri işemek sunulan şerbetlere
+Juliette Recamier'in kıymetli misafirleri
+
+namaza durduğu zaman, yıkıntının üzerinde
+o yalavaç kadın, dirigen ve dost
+müdafaa eder, gençlik hazinesini azimle
+vaaz edilmiş günler gibi, antisemitist
+
+aşık olan, tedbirsiz sözler söyler
+sinesi düğüm tutmaz ve geniştir sadrı
+enkaz altında kalmış, elinde bir fener
+yine de besmele çeker, avlar ceylanı`
+            },
             parias: {
                 title: "Parias Düğümü",
                 type: "Şiir",
