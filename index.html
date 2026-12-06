@@ -114,6 +114,7 @@
         <div id="mobile-menu" class="hidden md:hidden border-b border-stone-200 dark:border-stone-800 bg-stone-50 dark:bg-stone-950 px-6 py-4 flex flex-col gap-4 text-sm font-medium">
             <a href="#eserler" class="text-stone-600 dark:text-stone-400" data-i18n="nav_works">Eserler</a>
             <a href="#yazilar" class="text-stone-600 dark:text-stone-400" data-i18n="nav_writings">Yazılar & Şiirler</a>
+            <a href="istilahat.html" class="text-stone-600 dark:text-stone-300 hover:text-amber-700 dark:hover:text-amber-500 transition-colors">Istılahat</a>
             <a href="#soylesiler" class="text-stone-600 dark:text-stone-400" data-i18n="nav_talks">Söyleşiler</a>
             <a href="#biyografi" class="text-stone-600 dark:text-stone-400" data-i18n="nav_bio">Biyografi</a>
             <a href="#iletisim" class="text-stone-600 dark:text-stone-400" data-i18n="nav_contact">İletişim</a>
@@ -254,6 +255,25 @@
             </div>
         </section>
 
+        <!-- Günün Istılahı Kutusu -->
+<section class="max-w-5xl mx-auto px-6 py-6">
+    <div class="border border-stone-200 dark:border-stone-800 bg-stone-100/40 dark:bg-stone-900/30 p-6 rounded-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6 hover:border-amber-700/40 transition">
+        <div>
+            <div class="flex items-center gap-2 mb-2">
+                <span class="text-[10px] font-mono tracking-widest uppercase bg-amber-700/10 text-amber-800 dark:text-amber-400 px-2 py-0.5 rounded font-bold">Günün Istılahı</span>
+                <span id="daily-term-root" class="text-xs font-mono text-stone-400">و - ك - ل</span>
+            </div>
+            <h3 id="daily-term-title" class="font-display text-2xl font-bold text-stone-900 dark:text-stone-100 mb-1">Tevekkül</h3>
+            <p id="daily-term-desc" class="text-sm text-stone-600 dark:text-stone-400 max-w-2xl leading-relaxed">
+                Kulun, meşru bir gâyeye ulaşmak adına üzerine düşen maddî ve mânevî bütün sebeplere tevessül ettikten sonra neticeyi Cenâb-ı Hakk’a bırakması...
+            </p>
+        </div>
+        <a id="daily-term-link" href="istilahat.html#tevekkul" class="whitespace-nowrap inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400 hover:text-amber-800 transition">
+            <span>Istılahat'ta İncele</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+    </div>
+</section>
         <!-- Yazılar ve Şiirler Bölümü -->
         <section id="yazilar" class="py-20 md:py-28 border-b border-stone-200 dark:border-stone-800/60 bg-stone-100/30 dark:bg-stone-900/10">
             <div class="max-w-5xl mx-auto px-6">
@@ -1464,5 +1484,16 @@ ${data.content}
 
     <!-- Vercel Web Analytics -->
     <script defer src="/_vercel/insights/script.js"></script>
+    <script src="terms.js"></script>
+<script>
+    if (typeof termsData !== 'undefined' && termsData.length > 0) {
+        const dayOfYear = Math.floor((new Date() - new Date(new Date().getFullYear(), 0, 0)) / 1000 / 60 / 60 / 24);
+        const todayTerm = termsData[dayOfYear % termsData.length];
+        document.getElementById('daily-term-title').innerText = todayTerm.term;
+        document.getElementById('daily-term-root').innerText = todayTerm.root;
+        document.getElementById('daily-term-desc').innerText = todayTerm.summary;
+        document.getElementById('daily-term-link').href = 'istilahat.html#' + todayTerm.id;
+    }
+</script>
 </body>
 </html>
