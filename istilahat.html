@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Istılahat | Semih Samyürek</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        amber: { 500: '#d97706', 700: '#b45309', 800: '#92400e' }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #d97706; border-radius: 4px; }
+    </style>
+</head>
+<body class="bg-[#faf8f5] dark:bg-[#121212] text-stone-800 dark:text-stone-200 antialiased selection:bg-amber-800 selection:text-white transition-colors duration-300">
+
+    <!-- Üst Gezinme -->
+    <header class="border-b border-stone-200 dark:border-stone-800 sticky top-0 bg-[#faf8f5]/90 dark:bg-[#121212]/90 backdrop-blur z-50">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="index.html" class="font-display text-lg font-bold tracking-wide text-stone-900 dark:text-stone-100 flex items-center gap-2">
+                <span>&larr; Ana Sayfa</span>
+            </a>
+            <div class="flex items-center gap-4">
+                <span class="font-display font-bold text-amber-700 dark:text-amber-500 tracking-wider uppercase text-sm">Istılahat</span>
+                <button onclick="toggleDarkMode()" class="p-2 text-stone-600 dark:text-stone-300 hover:text-amber-700 transition">
+                    <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+                    <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-8">
+        <!-- Başlık ve Arama -->
+        <div class="mb-8 border-b border-stone-200 dark:border-stone-800 pb-6">
+            <h1 class="font-display text-3xl md:text-4xl font-bold text-stone-900 dark:text-stone-100 mb-2">Istılahat</h1>
+            <p class="text-sm text-stone-600 dark:text-stone-400 max-w-2xl">
+                Kavramların Batı pozitivizmiyle iğdiş edilmiş manalarına karşı; Kur'ân, Sünnet ve İslâmî tefekkür dairesinde nasslarla tayin edilen hakiki hudutları.
+            </p>
+            <div class="mt-6 relative max-w-md">
+                <i data-lucide="search" class="w-4 h-4 absolute left-3 top-3 text-stone-400"></i>
+                <input type="text" id="termSearch" oninput="filterTerms()" placeholder="Kavram, kök veya ayet ara..." 
+                       class="w-full pl-9 pr-4 py-2 text-sm bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-sm focus:outline-none focus:border-amber-700 dark:focus:border-amber-500">
+            </div>
+        </div>
+
+        <!-- Ana Düzen: Sol Liste, Sağ Detay -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+            <!-- Sol Kavram Listesi -->
+            <aside class="md:col-span-4 border border-stone-200 dark:border-stone-800 rounded-sm p-3 bg-white dark:bg-stone-900/60 max-h-[75vh] overflow-y-auto custom-scrollbar">
+                <div id="termsList" class="space-y-1">
+                    <!-- Dinamik Liste -->
+                </div>
+            </aside>
+
+            <!-- Sağ Geniş Okuma Alanı -->
+            <section id="termDetail" class="md:col-span-8 border border-stone-200 dark:border-stone-800 rounded-sm p-6 md:p-8 bg-white dark:bg-stone-900/40">
+                <!-- Dinamik Detay -->
+            </section>
+        </div>
+    </main>
+
+    <script src="terms.js"></script>
+    <script>
+        let currentTermId = null;
+
+        function renderList(filteredData = termsData) {
+            const listEl = document.getElementById('termsList');
+            if (filteredData.length === 0) {
+                listEl.innerHTML = '<p class="text-xs text-stone-500 p-3">Kavram bulunamadı.</p>';
+                return;
+            }
+            listEl.innerHTML = filteredData.map(item => `
+                <button onclick="selectTerm('${item.id}')" 
+                        id="btn-${item.id}"
+                        class="w-full text-left px-3 py-2.5 rounded-sm transition flex items-center justify-between group ${item.id === currentTermId ? 'bg-amber-700/10 text-amber-800 dark:text-amber-400 font-semibold border-l-2 border-amber-700' : 'hover:bg-stone-100 dark:hover:bg-stone-800/60 text-stone-700 dark:text-stone-300'}">
+                    <div>
+                        <span class="font-display tracking-wide">${item.term}</span>
+                        <span class="block text-[11px] text-stone-400 font-mono">${item.root}</span>
+                    </div>
+                    <span class="text-[10px] uppercase font-mono px-1.5 py-0.5 rounded bg-stone-100 dark:bg-stone-800 text-stone-500">${item.category}</span>
+                </button>
+            `).join('');
+        }
+
+        function selectTerm(id) {
+            currentTermId = id;
+            window.location.hash = id;
+            renderList();
+            const item = termsData.find(t => t.id === id);
+            if (!item) return;
+
+            const detailEl = document.getElementById('termDetail');
+            detailEl.innerHTML = `
+                <div class="border-b border-stone-200 dark:border-stone-800 pb-5 mb-6 flex flex-wrap items-center justify-between gap-4">
+                    <div>
+                        <div class="flex items-center gap-3 mb-1">
+                            <h2 class="font-display text-3xl font-bold text-stone-900 dark:text-stone-100">${item.term}</h2>
+                            <span class="text-sm font-mono text-amber-700 dark:text-amber-500 bg-amber-50 dark:bg-amber-950/30 px-2 py-0.5 rounded border border-amber-200/50 dark:border-amber-800/40">${item.root}</span>
+                        </div>
+                        <span class="text-xs uppercase font-mono text-stone-400">${item.category}</span>
+                    </div>
+                    <button onclick="navigator.clipboard.writeText(window.location.href); alert('Bağlantı kopyalandı.');" class="inline-flex items-center gap-1.5 text-xs text-stone-500 hover:text-amber-700 transition">
+                        <i data-lucide="share-2" class="w-3.5 h-3.5"></i>
+                        <span>Paylaş</span>
+                    </button>
+                </div>
+
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-xs uppercase font-mono tracking-widest text-amber-700 dark:text-amber-500 mb-2 font-semibold">Lügat ve Kök Mânâsı</h3>
+                        <p class="text-sm leading-relaxed text-stone-700 dark:text-stone-300 bg-stone-50 dark:bg-stone-900/80 p-3.5 border-l-2 border-stone-300 dark:border-stone-700 rounded-r-sm">${item.lugat}</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xs uppercase font-mono tracking-widest text-amber-700 dark:text-amber-500 mb-2 font-semibold">Istılah Mânâsı</h3>
+                        <div class="text-sm leading-relaxed text-stone-800 dark:text-stone-200 space-y-3 font-serif whitespace-pre-line">${item.istilah}</div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xs uppercase font-mono tracking-widest text-amber-700 dark:text-amber-500 mb-3 font-semibold">Kur'ân-ı Kerîm'deki Yeri</h3>
+                        <div class="space-y-3">
+                            ${item.quran.map(q => `
+                                <div class="p-4 border border-stone-200 dark:border-stone-800 rounded-sm bg-stone-50/50 dark:bg-stone-900/30">
+                                    <div class="text-xs font-bold text-stone-800 dark:text-stone-200 mb-1">${q.title}</div>
+                                    <div class="text-sm text-amber-800 dark:text-amber-400 font-serif italic mb-2">${q.verse}</div>
+                                    <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">${q.desc}</p>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xs uppercase font-mono tracking-widest text-amber-700 dark:text-amber-500 mb-3 font-semibold">Sünnet-i Seniyye'deki Yeri</h3>
+                        <div class="space-y-3">
+                            ${item.sunnah.map(s => `
+                                <div class="p-4 border border-stone-200 dark:border-stone-800 rounded-sm bg-stone-50/50 dark:bg-stone-900/30">
+                                    <div class="text-xs font-bold text-stone-800 dark:text-stone-200 mb-1">${s.title}</div>
+                                    <div class="text-sm text-stone-800 dark:text-stone-200 font-serif mb-2 font-medium">${s.hadith}</div>
+                                    <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">${s.desc}</p>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+
+                    ${item.fikir ? `
+                    <div class="border-t border-stone-200 dark:border-stone-800 pt-5">
+                        <h3 class="text-xs uppercase font-mono tracking-widest text-amber-700 dark:text-amber-500 mb-2 font-semibold">Edebî / Fikrî Kullanım</h3>
+                        <div class="bg-amber-950/5 dark:bg-amber-950/20 border-l-2 border-amber-700 dark:border-amber-500 p-4 rounded-r-sm">
+                            <blockquote class="text-sm font-serif italic text-stone-800 dark:text-stone-200 whitespace-pre-line leading-relaxed mb-2">${item.quote}</blockquote>
+                            <div class="text-[11px] font-mono text-stone-500 text-right">— ${item.source}</div>
+                            <p class="text-xs text-stone-600 dark:text-stone-400 mt-2">${item.note}</p>
+                        </div>
+                    </div>
+                    ` : ''}
+                </div>
+            `;
+            lucide.createIcons();
+        }
+
+        function filterTerms() {
+            const query = document.getElementById('termSearch').value.toLowerCase();
+            const filtered = termsData.filter(t => 
+                t.term.toLowerCase().includes(query) || 
+                t.root.toLowerCase().includes(query) ||
+                t.istilah.toLowerCase().includes(query)
+            );
+            renderList(filtered);
+        }
+
+        function toggleDarkMode() {
+            document.documentElement.classList.toggle('dark');
+            localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+        }
+
+        window.onload = () => {
+            if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark');
+            }
+            lucide.createIcons();
+            const hash = window.location.hash.replace('#', '');
+            const initialId = hash && termsData.some(t => t.id === hash) ? hash : termsData[0]?.id;
+            renderList();
+            if (initialId) selectTerm(initialId);
+        };
+    </script>
+</body>
+</html>
