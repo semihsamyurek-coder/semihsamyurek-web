@@ -196,6 +196,56 @@ const termsData = [
         ]
     },
     {
+        id: "hurriyet",
+        term: "Hürriyet",
+        root: "ح - ر - ر (h-r-r)",
+        category: "Ahlâk / Siyaset",
+        summary: "Kulun sahte ilâhlara, devlete, sermayeye ve nefse esaretten kurtularak doğrudan Hâlık’a râm olması; rubûbiyyete teslimiyetle izzet bulmasıdır.",
+        lugat: "Arapça h-r-r (حرر) kökünden gelir. Lügatte asil, katıksız, temiz, şerefli ve haysiyetli olmak; esaretin ve köleliğin zıddı olarak başkasının boyunduruğu ve mülkiyeti altında bulunmamak demektir. Hilesiz, saf ve cürufsuz altına zehebun hurr, soylu ve terbiyeli ata farasun hurr tesmiye edilmesi bu köktendir.",
+        istilah: `Kulun; Cenâb-ı Hak’tan gayrı bütün sahte ilâhlara, zâlim muktedirlere, devlete, sermayeye ve kendi süflî nefsinin hayvânî arzularına kul-köle olmaktan kurtularak doğrudan doğruya Hâlık’a râm olması, rubûbiyyete teslimiyetle izzet bulmasıdır.\n\nLiberalizmin vazettiği "hiçbir şer'î ve ahlâkî hudut tanımaksızın nefsin hevasına kapılmak, sermayenin kayıtsız şartsız tahakkümü ve her türlü bağdan soyutlanmış atomize birey" şeklindeki seküler hürriyet telakkisine mukabil İslâm tefekküründe hürriyet; hevayı terk edip ubûdiyyete (Allah’a kulluğa) ermektir. Kul, Allah’a kul olduğu nispette mahlûkatın, piyasanın ve ceberut sistemlerin tahakkümünden hürleşir. Hakiki hürriyet, kayıtsızlık ve başıboşluk değil; haddini bilmek ve fıtrata teslim olmaktır.`,
+        quran: [
+            {
+                title: "Tâğûtu Reddetmekle Kaim Sarsılmaz Kurtuluş",
+                verse: "«Dinde zorlama yoktur. Doğruluk (rüşd), sapıklıktan (gayy) kesinlikle ayrılmıştır. Kim tâğûtu inkâr edip Allah’a iman ederse, şüphesiz kopmak bilmeyen en sağlam kulpa (el-urvetü'l-vüskâ) tutunmuştur...» (el-Bakara 2/256)",
+                desc: "Âyet-i kerîme; hakiki istiklâl ve hürriyetin, beşerî azgınlık ve tahakküm odaklarını (tâğût) toptan reddederek vahyin rehberliğine teslim olmakla vücut bulduğunu bildirir."
+            },
+            {
+                title: "Beşerî Tahakküm Prangalarını Kırmak",
+                verse: "«...O peygamber, onlara iyiliği emreder, onları kötülükten meneder; onlara temiz şeyleri helâl, pis şeyleri haram kılar. Sırtlarındaki ağır yükleri ve üzerlerindeki bağları, zincirleri (el-ağlâl) kaldırıp atar...» (el-A‘râf 7/157)",
+                desc: "Nübüvvetin gayesi; insanları tiranların, ruhbanların ve sömürü çarklarının vurduğu sahte prangalardan âzâde kılarak fıtrî haysiyetine kavuşturmaktır."
+            }
+        ],
+        sunnah: [
+            {
+                title: "Metaya ve Sermayeye Kölelikten İhtar",
+                hadith: "«Altının kulu, gümüşün kulu, kumaşın ve lüks giysinin kulu olan helâk olsun! Kendisine verilirse hoşnut olur, verilmezse öfkelenir.» (Buhârî, Cihâd, 70)",
+                desc: "Bu nebevî beyan; maddenin, servetin ve tüketim iştahının insanı nasıl esir aldığını teşhis eder; hürriyetin eşyaya kul olmamakla başladığını açıkça ortaya koyar."
+            },
+            {
+                title: "Kullara Kulluktan Halâs Olma Dâvâsı",
+                hadith: "İslâm ordusunun hürriyet ufkunu, Kadisiye Seferi'nde Sasani Başkumandanı Rüstem’in huzuruna çıkan sahâbî Rib‘î b. Âmir (r.a.) Nebevî terbiyeyle şöyle haykırmıştır: «Allah bizi; dileyen kullarını kullara kulluktan kurtarıp Allah’a kulluğa, dünyanın darlığından âhiretin genişliğine, bâtıl dinlerin ve nizamların zulmünden İslâm’ın adâletine çıkarmak için gönderdi.» (Taberî, Târîhu'r-Rusul ve'l-Mülûk, III/520)",
+                desc: "Hürriyet davasının beşerî efendilere kulluğu yıkıp doğrudan ubûdiyyete ermek olduğu tescil edilmiştir."
+            }
+        ],
+        fikir: [
+            {
+                author: "Mehmet Âkif Ersoy (Hürriyet)",
+                quote: "\"Hürriyeti aldık!\" dediler, gaybe inandık;\n\"Eyvah, bu baziçede bizler yine yandık!\"\nCem'iyyete bir fırka dedik, tefrika çıktı:\nSapsağlam iken milletin erkanını yıktı.\n\"Turan ili\" namiyle bir efsane edindik;\n\"Efsane, fakat, gaye!\" deyip az mı didindik?\nKaç yurda veda etmedik artık bu uğurda?\nElverdi gidenler, acıyın eldeki yurda!",
+                comment: "Tanzimat ve Meşrutiyet aydınlarının Batı'dan ithal ettiği afakî \"hürriyet\" naralarının milleti nasıl bir siyasi tefrikaya, devleti çöküşe ve vatan kayıplarına sürükleyen bir aldanışa dönüştüğünü sergiler."
+            },
+            {
+                author: "Mehmet Âkif Ersoy (Süleymaniye Kürsüsünde)",
+                quote: "Türlü adlarla çıkan namütenahi gazete,\nAyrılık tohumunu bol bol atıyor memlekete.\nİt yetiştirmek için toprağı gayet münbit\nBularak fuhş ekiyor salma gezen bir sürü it\nYürüyor dine beş on maskara, alkışlanıyor,\nNesl-i hazır bunu hürriyet-i vicdan sanıyor.",
+                comment: "Mütedeyyin cemiyetin mukaddesatına taarruz etmeyi, ahlâkî çözülmeyi ve nefsanî azgınlığı \"vicdan hürriyeti\" kisvesi altında pazarlayan modern ifsadı teşhir eder."
+            },
+            {
+                author: "Namık Kemal (Hürriyet Kasidesi)",
+                quote: "Ne mümkün zulm ile bidâd ile imhâ-yı hürriyet\nÇalış idrâki kaldır muktedirsen âdemiyetten\nGönülde cevher-i elmâsa benzer cevher-i gayret\nEzilmez şiddet-i tazyikten te'sir-i sıkletten\nNe efsunkâr imişsin ah ey didâr-ı hürriyet\nEsîr-i aşkın olduk gerçi kurtulduk esâretten",
+                comment: "Zulmün ve istibdadın hiçbir cebirle yok edemeyeceği fıtrî insanlık haysiyetini ve hakka râm olan gayret cevherini ortaya koyar."
+            }
+        ]
+    },
+    {
         id: "tevekkul",
         term: "Tevekkül",
         root: "و - ك - ل (v-k-l)",
