@@ -142,15 +142,19 @@
                 `;
             }
 
-            let fikirHtml = '';
-            if (item.fikir) {
+let fikirHtml = '';
+            if (item.fikir && item.fikir.length > 0) {
                 fikirHtml = `
                     <div class="border-t border-stone-200 dark:border-stone-800 pt-5 mt-6">
-                        <h3 class="text-xs uppercase font-mono tracking-widest text-amber-700 dark:text-amber-500 mb-2 font-semibold">Edebî / Fikrî Kullanım</h3>
-                        <div class="bg-amber-950/5 dark:bg-amber-950/20 border-l-2 border-amber-700 dark:border-amber-500 p-4 rounded-r-sm">
-                            <blockquote class="text-sm font-serif italic text-stone-800 dark:text-stone-200 whitespace-pre-line leading-relaxed mb-2">${item.fikir.quote}</blockquote>
-                            <div class="text-[11px] font-mono text-stone-500 text-right">— ${item.fikir.source}</div>
-                            <p class="text-xs text-stone-600 dark:text-stone-400 mt-2">${item.fikir.note}</p>
+                        <h3 class="text-xs uppercase font-mono tracking-widest text-amber-700 dark:text-amber-500 mb-3 font-semibold">Edebî / Klâsik Kullanım</h3>
+                        <div class="space-y-4">
+                            ${item.fikir.map(f => `
+                                <div class="bg-amber-950/5 dark:bg-amber-950/20 border-l-2 border-amber-700 dark:border-amber-500 p-4 rounded-r-sm">
+                                    <div class="text-xs font-bold text-stone-900 dark:text-stone-100 font-display mb-1.5">${f.author}</div>
+                                    <blockquote class="text-sm font-serif italic text-stone-800 dark:text-stone-200 whitespace-pre-line leading-relaxed mb-2.5">${f.quote}</blockquote>
+                                    <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed font-sans border-t border-stone-200/60 dark:border-stone-800/60 pt-2">${f.comment}</p>
+                                </div>
+                            `).join('')}
                         </div>
                     </div>
                 `;
