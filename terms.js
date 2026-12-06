@@ -47,9 +47,8 @@ const termsData = [
             quote: "Çalış dedikçe şeriat, çalışmadın, durdun;\nOnun hesabına birçok hurafe uydurdun!\nBıraktın azmi, hayata tevekkül ettim dedin;\nİpince bir ipe bindin, mukadderatı yedin!",
             note: "Mehmet Âkif Ersoy, Safahat’ta tevekkülün tembellik ve atâlet kisvesi yapılmasına şiddetle çatarken, hakiki tevekkülü bizzat sa'y ve cehde rapteder."
         }
-    }
-];,
-{
+    },
+    {
         id: "gaza",
         term: "Gazâ",
         root: "غ - ز - و (ġ-z-w)",
@@ -87,3 +86,4 @@ const termsData = [
             note: "Gazânın şahsî bir cenk değil; Hz. Ali’nin kılıcına yemin edeceği, Nebevî rızayı celbedecek ve müminler zümresini Mevlâ'nın sevk ettiği meşru bir dâvâ olduğunu tevsik eder."
         }
     }
+];
