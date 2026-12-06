@@ -91,7 +91,6 @@ const termsData = [
                 quote: "Gevherî bu nazma kâmil bakınca\nBilür ehli mâh-ı Sîni yakınca\nBâb-ı Humâyun’a tuğlar çıkınca\nAdûların aklı perîşan oldu",
                 comment: "Klasik Türk nizam ve gazâ telakkisinde devletin celâdeti ve tuğların dikilişi karşısında düşmanın (adûnun) kibrini ve kurduğu bütün hesâbî düzeni dağıtan dehşeti ortaya koyar."
             }
-        ]
     },
     {
         id: "futuhat",
