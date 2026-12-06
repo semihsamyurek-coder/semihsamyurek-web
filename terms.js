@@ -161,6 +161,61 @@ const termsData = [
         ]
     },
     {
+        id: "cehalet",
+        term: "Cehâlet",
+        root: "ج - ه - ل (c-h-l)",
+        category: "Ahlâk / İtikad",
+        summary: "Hakkı ve haddi bilmeme, ilâhî hakikatlere karşı duygularının ve nefsinin esiri olarak vakar ve hilmden uzaklaşma, fevrîlikle davranma halidir.",
+        lugat: "Arapça c-h-l (جهل) kökünden gelir. Lügatte bilmemek, ilimden mahrum olmak, hafifmeşrep davranmak, hiddet ve öfkeyle haddi aşmak, vakar ve hilmin zıddına pervasızlaşmak mânâsındadır. Kur'ân-ı Kerîm'de bu kökten türeyen kelimeler yirmi dört yerde zikredilir. Mübalağa kalıbı olan cehûl; hilkatindeki zayıflık ve nefsin hevası sebebiyle haddini bilmeyen, cehalette taşkınlık eden demektir. Türkçede câhil; bilgisiz, tecrübesiz, ham ve edep dairesinden uzak kimseyi ifade eder.",
+        istilah: `Hakkı ve haddi bilmeme, ilâhî hakikatlere karşı duygularının ve nefsinin esiri olarak fevrîlikle davranma halidir.\n\nCehalet; zihinde malumat eksikliğinden ibaret kuru bir enformasyon noksanlığı değildir. Hakiki cehalet; haddini bilmemek, fıtratı ve eceli unutarak dünyaya kazık çakacakmışçasına hesaba dalmak, nassın terazisinden koparak kibre ve taşkınlığa kapılmaktır. Beşeri insan kılan unsur kuru enformasyon biriktirmek değil; ilmi hilm, edep ve vakarla yoğurup amele dönüştürmektir. Nitekim câhillerin sataşması karşısında Rahmân’ın has kullarının gösterdiği tavır; hislerle kavgaya tutuşmak değil, akl-ı selim ve vakarla "selâm" deyip kötülüğü iyilikle savmaktır.`,
+        quran: [
+            {
+                title: "Câhillerin Sataşmasına Karşı Vakar ve Selâm",
+                verse: "«Rahmân'ın kulları, yeryüzünde vakar ve tevazu ile yürürler. Câhiller kendilerine laf atıp sataştıkları zaman, 'Selâm!' derler.» (el-Furkân 25/63)",
+                desc: "Bu hitaptaki 'selâm'; vakarı muhafaza ederek seviyesiz münakaşadan ve kötülükten uzaklaşma, fitneye bulaşmama iradesidir. Rahmân'ın has kulları vaktini ve izzetini haddini bilmezlerin hevasına harcamaz."
+            },
+            {
+                title: "Kötülüğü İyilikle Savmak ve Sabır",
+                verse: "«İşte onlara, sabretmelerinden ötürü mükâfatları iki defa verilecektir. Bunlar kötülüğü iyilikle savarlar, kendilerine verdiğimiz rızıktan da Allah rızası için infak ederler.» (el-Kasas 28/54)",
+                desc: "Cehaletin kabalığına ve taşkınlığına karşı müminin tavrı; nefsanî intikam hırsı gütmek değil, sabırla kötülüğü bertaraf etmektir."
+            },
+            {
+                title: "Öfkeyi Yutmak ve İhsan Ahlâkı",
+                verse: "«O müttakîler ki bollukta ve darlıkta infak ederler, öfkelerini yutarlar ve insanların kusurlarını affederler. Allah da muhsinleri sever.» (Âl-i İmrân 3/134)",
+                desc: "Cehlin getirdiği kör hiddet ve taşkınlığa mukabil; öfkeyi boğmak, af ile muamele etmek takvânın ve hilmin esasıdır."
+            }
+        ],
+        sunnah: [
+            {
+                title: "Cehaletten ve Cehil Yapılmasından Sığınma",
+                hadith: "Resûlullah (s.a.v.), evinden her çıkışında haddi aşmaktan ve cehalete muhatap olmaktan Cenâb-ı Hakk'a şöyle iltica buyurmuştur: «Allah’ın adıyla, Allah’a tevekkül ettim... Allahım! Sapmaktan yahut saptırılmaktan, ayağımın kaymasından yahut kaydırılmasından, zulmetmekten yahut zulme uğramaktan, cehâlet etmekten (cahillik yapıp haddi aşmaktan) yahut bana karşı cehâlet edilmesinden (bana cahilce davranılmasından) sana sığınırım.» (Ebû Dâvûd, Edeb, 112; Tirmizî, Daavât, 34)",
+                desc: "Nebevî iltica; cehaleti hem başkasına taşkınlık yapma tehlikesi hem de muhatabın nobranlığına maruz kalma zaafı olarak tanımlar."
+            },
+            {
+                title: "Oruçlunun Câhile Karşı Vakarı",
+                hadith: "«Biriniz oruçlu olduğu gün kötü söz söylemesin, bağırıp çağırmasın, câhillik yapmasın (fe-lâ yechel). Şayet biri kendisine söver yahut sataşırsa, 'Ben oruçluyum' desin.» (Buhârî, Savm, 9; Müslim, Sıyâm, 163)",
+                desc: "İbadet ve takvâ şuurunun; câhilâne sürtüşmelere girmemek, nefsi cehaletin hırçınlığından tenzih etmek olduğu vazolunur."
+            }
+        ],
+        fikir: [
+            {
+                author: "Yunus Emre",
+                quote: "Eger güher isterisen hıdmet eyle ‘âriflere\nCâhil bin söz söylerise ma’nîde miskâl olmaya\n\nDanışmanun câhili onamaz dervîşleri\nDervîşile danışman yavlak arışgan olur\n\nCâhildür ma‘nîden almaz oturur karârı gelmez\nÖlecegini hîç sanmaz yüz bin yıllık teşvîş ider\n\nBî-çâre Yûnus’un altûn sözini\nCâhile söylemen kızıl pûl eyler\n\nDünyâya gelen göçer bir bir şerbetin içer\nBu bir köpridür geçer câhiller anı bilmez\n\nHep gafletile gâfil gafleti n’ider ‘âkil\nBin söylesen key câhil ‘irfân yolına girmez",
+                comment: "Câhilin bin lakırdısının hakikat terazisinde miskal etmeyişini, dünyayı fâni bir köprü göremeyişini ve altın kelâmı pul eden idraksizliğini teşhir eder."
+            },
+            {
+                author: "Mehmet Âkif Ersoy (Olmaz ya... Tabii...)",
+                quote: "-Hiç bilenle bilmeyen bir olur mu? -\n(Kuran-ı Kerim)\nOlmaz ya... Tabii... Biri insan, biri hayvan!\nÖyleyse cehalet denilen yüz karasından\nKurtulmaya azmetmeli baştanbaşa millet.\nKâfi değil mi, yoksa bu son ders-i felaket?",
+                comment: "Nassın vazettiği ilim-cehalet ayrımını milletin hayat-memat davası kılarak; cehaleti cemiyeti çökerten, insanı hayvânî seviyeye düşüren mutlak bir felâket olarak niteleyen haykırıştır."
+            },
+            {
+                author: "Neyzen Tevfik (Üçüncü Arz-ı Hâl)",
+                quote: "Bu umman-ı belaya yok mu sahil yâ Rasülallah?\nBu körlükle selamet gayrıkabil yâ Rasülallah.\nCehalet manevi bir şahs-ı fail yâ Rasülallah.\nNiçin Türk'e aman vermez bu hâil yâ Rasülallah?\nBu millet olmasın mı hakka nail yâ Rasülallah?",
+                comment: "Cehaleti milletin yolunu kesen, istikbalini boğan ve milleti hakikate ermekten alıkoyan faal, karanlık bir engel (hâil) olarak teşhis eder."
+            }
+        ]
+    },
+    {
         id: "futuhat",
         term: "Fütûhât",
         root: "ف - ت - ح (f-t-h)",
