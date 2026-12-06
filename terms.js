@@ -83,7 +83,50 @@ const termsData = [
         fikir: {
             source: "Klâsik Şiirimizden (Nef‘î & Taşlıcalı Yahyâ)",
             quote: "Tîğine n’ola yemîn eylerse rûh-ı Murtazâ\nBir gazâ ettin ki hoşnûd eyledin Peygamber’i\n— Nef‘î\n\nGazâya saldı Mevlâmuz gürûh-ı ehl-i îmânı\nTalazlandırdı nusret yelleri deryâ-yı insânı\n— Taşlıcalı Yahyâ Bey",
-            note: "Gazânın şahsî bir cenk değil; Hz. Ali’nin kılıcına yemin edeceği, Nebevî rızayı celbedecek ve müminler zümresini Mevlâ'nın sevk ettiği meşru bir dâvâ olduğunu tevsik eder."
+            note: "Gazânın şahsî bir cenk değil; Nebevî rızayı celbedecek ve müminler zümresini Mevlâ'nın sevk ettiği meşru bir dâvâ olduğunu tevsik eder."
+        }
+    },
+    {
+        id: "futuhat",
+        term: "Fütûhât",
+        root: "ف - ت - ح (f-t-h)",
+        category: "Hukuk / Siyaset",
+        summary: "İslâm’ın tebliğ ve adâletine sed çeken siyasî ve zâlimâne engellerin bertaraf edilerek bir beldenin İslâm idaresine, emânına ve hukuk düzenine dâhil edilmesidir.",
+        lugat: "Arapça f-t-h (فتح) kökünden türeyen feth kelimesinin çoğuludur. Lügatte kapalı olanı açmak, kilidi çözmek, yolu açığa çıkarmak ve hasımlar arasındaki davayı kesin bir hükme bağlayıp neticelendirmek demektir. Çoğulu olan fütûhât; art arda vuku bulan fetihleri, peş peşe açılan memleketleri ve genişleyen nizamı ifade eder.",
+        istilah: `İslâm’ın tebliğ ve adâletine sed çeken siyasî ve zâlimâne engellerin bertaraf edilerek bir beldenin İslâm idaresine, emânına ve hukuk düzenine dâhil edilmesidir.\n\nFütûhât; doğrudan doğruya bâtılın örtüsünü kaldırma, insan ile hakikat arasına gerilen zorbaca perdeleri yıkarak tebaaya adâlet, emniyet ve vicdan hürriyeti bahşetme ameliyesidir. Kılıcın açtığı sahada hukukun, imarın ve ihyânın kök salması; ahâlinin can, mal ve ırz emniyetinin zımmî hukukuyla teminat altına alınması esastır. Bâtınî sahada ise basiretin açılması, kalbin feyz ve hakikate kapı aralaması mânâsına gelir.`,
+        quran: [
+            {
+                title: "Müstakil ve Aşikâr Zafer (Feth-i Mübîn)",
+                verse: "«Şüphesiz biz sana apaçık bir fetih (fethan mübînâ) ihsan ettik.» (el-Feth 48/1)",
+                desc: "Hudeybiye Mütarekesi üzerine nâzil olan bu âyet-i kerîme; fethin asıl kuvvetinin sulh, ahid ve emniyet zeminini açarak kalpleri hakikate ısındırmak olduğunu ortaya koyar."
+            },
+            {
+                title: "Nusret ve Beldelerin Açılışı",
+                verse: "«Allah’ın yardımı ve fetih (feth) geldiği zaman; insanların fevc fevc Allah’ın dinine girdiklerini gördüğünde...» (en-Nasr 110/1-2)",
+                desc: "Mekke fethini müjdeleyen bu hitap; fütûhâtın gayesini ve semeresini doğrudan doğruya insanların kendi rızalarıyla adâlet ve hidayet dairesine girmesi şeklinde beyan buyurur."
+            },
+            {
+                title: "Hak ile Hükmetme ve Açıklığa Kavuşturma",
+                verse: "«...Rabbimiz! Bizimle kavmimiz arasında hak ile hükmet (ifteh), sen hükmedenlerin (fâtihîn) en hayırlısısın.» (el-A‘râf 7/89)",
+                desc: "Kök mânânın nasslardaki karşılığı olarak feth; hak ile bâtılı birbirinden ayırmak, adâlet davasını kesin bir hükümle zafere ulaştırmaktır."
+            }
+        ],
+        sunnah: [
+            {
+                title: "Mekke’nin Fethi ve Umumi Af",
+                hadith: "Resûlullah (s.a.v.) Mekke’ye fâtih olarak girdiği gün, ahâliye şu hükmü tebliğ buyurmuştur: «Bugün size kınama yoktur. Gidiniz, hepiniz serbestsiniz (tulekâ).» (Beyhakî, es-Sünenü'l-Kübrâ, IX/118)",
+                desc: "Bu Nebevî tasarruf; fütûhâtın intikam ve tahakküm hırsıyla değil, adâlet ve ihsan ahlâkıyla kaim olduğunu bizzat tatbikatla göstermiştir."
+            },
+            {
+                title: "Kostantiniyye Müjdesi",
+                hadith: "«Kostantiniyye mutlaka fethedilecektir (le-tüftehanne). Onu fetheden kumandan ne güzel kumandandır, o ordu ne güzel ordudur!» (Ahmed b. Hanbel, Müsned, IV/335; Hâkim, el-Müstedrek, IV/422)",
+                desc: "Bu hadis-i şerif; fütûhât mefhumunu bizzat fethin ahlâkî ve siyasî gayesi kılmıştır."
+            }
+        ],
+        fikir: {
+            source: "Keşfî (1663 Uyvar Seferi Koçaklaması)",
+            quote: "Keşfî der ki hele düşman bozuldu\nNemçe Kralının bağrı ezildi\nFeth-i fütûh olup name yazıldı\nMüjde gelüb Sultan Mehemmed Hân’a",
+            note: "Uyvar Kalesi'nin fethi üzerine pâdişâha yazılan zafernâme geleneğinde, kazanılan büyük muzafferiyetin bizzat 'feth-i fütûh' (fetihler fethi) terkibiyle kaydedilişini gösterir."
         }
     }
 ];
