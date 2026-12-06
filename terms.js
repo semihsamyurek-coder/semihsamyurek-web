@@ -106,6 +106,61 @@ const termsData = [
         ]
     },
     {
+        id: "beser",
+        term: "Beşer",
+        root: "ب - ش - ر (b-ş-r)",
+        category: "Hilkat / Varlık",
+        summary: "İnsanın maddî, biyolojik, cismanî ve ten planındaki varlığı; zaaf, ecel ve ihtiyaç gibi toprağa bağlı tabiî vasıflarının mecmuudur.",
+        lugat: "Arapça b-ş-r (بشر) kökünden gelir. Beşere (deri, ten) kelimesinin çoğuludur; hususiyle insan cildinin dış yüzeyini, görünen kabuğunu ifade eder. İnsana bu kökten hareketle beşer denilmesi, hayvanlar gibi yün, kıl veya tüyle kaplı olmayıp derisinin doğrudan görünür ve dış tesirlere açık bulunmasındandır. Müjde ve sevinç haberine bişâret denmesi de sevinç halinin insanın yüz derisine ve simasına aksedip rengini tebdil eylemesindendir.",
+        istilah: `İnsanın maddî, biyolojik, cismanî ve ten planındaki varlığı; yeme, içme, uyuma, zevceye meyil, zaaf ve ecel gibi toprağa bağlı tabiî vasıflarının mecmuudur.\n\nKur'ân-ı Kerîm'de insanın doğrudan çamurdan, topraktan ve nutfeden halk ediliş safhası anlatılırken bilhassa beşer lafzı tercih olunur. Zira beşer, varlığın ham maddesi ve cismanî alt yapısıdır; insanın kemâle ermesi ise bu biyolojik kabuğun ilâhî vahiy, akıl ve ruh ile yoğrulup ahlâkî mesuliyet yüklenmesiyle mümkündür. Kulun vazifesi; beşerî zaaflar ve süflî iştihalar dairesinde çakılıp kalmak değil, fıtrata nefhedilen ruhu işleterek hilkatin gayesi olan "insan-ı kâmil" rütbesine ermektir.`,
+        quran: [
+            {
+                title: "Topraktan Çıkan Cismanî Varlık",
+                verse: "«Sizi bir topraktan yaratması, sonra da sizin birer beşer (beşerun) olarak yeryüzüne yayılmanız O’nun delillerindendir.» (er-Rûm 30/20)",
+                desc: "Âyet-i kerîme; beşer mefhumunu doğrudan doğruya toprağa rapteder; insanın yeryüzündeki fizikî mevcudiyetini ve çoğalmasını ilâhî kudretin bir âyeti olarak tanzim eder."
+            },
+            {
+                title: "Çamurdan Beşere, Ruhtan İnsana İntikal",
+                verse: "«Hani Rabbin meleklere demişti ki: 'Ben çamurdan bir beşer (beşerâ) yaratmaktayım. Onu tesviye edip (şekillendirip) içine ruhumdan üflediğim zaman, derhal ona secdeye kapanın!'» (Sâd 38/71-72)",
+                desc: "Bu hitap; beşerin topraktan yoğrulan maddî ceset safhası olduğunu, ancak ilâhî ruhun nefhedilmesi ve hilkatin tesviyesiyle meleklerin secde edeceği bir hilkat şerefine kavuştuğunu beyan eder."
+            },
+            {
+                title: "Peygamberlerin Cismanî Vasfı",
+                verse: "«...De ki: Ben de ancak sizin gibi bir beşerim (beşerun mislüküm); şu var ki bana ilâhınızın bir tek ilâh olduğu vahyolunuyor...» (el-Kehf 18/110)",
+                desc: "Peygamberlerin melek değil, acıkan, evlenen, yorulan ve vefat eden beşerî bir bedene sahip oldukları; fakat vahiy ve nübüvvet ile beşeriyetin fevkinde bir irşad makamına erdikleri bildirilir."
+            }
+        ],
+        sunnah: [
+            {
+                title: "Beşeriyet Zaafı ve Unutma",
+                hadith: "Resûlullah (s.a.v.), namazda sehiv vuku bulduğunda beşerî vasfını ashâbına şöyle beyan buyurmuştur: «Ben de ancak sizin gibi bir beşerim; sizin unuttuğunuz gibi ben de unuturum. Unuttuğum zaman bana hatırlatın.» (Buhârî, Salât, 31; Müslim, Mesâcid, 89)",
+                desc: "Bu hadis-i şerif; peygamberlik ismetine halel gelmeksizin bedenin ve beşerî fıtratın getirdiği zaafların tabiiyetini vazeder."
+            },
+            {
+                title: "Hükümde Zâhire Bakma ve Beşerî İdrak",
+                hadith: "«Ben ancak bir beşerim. Sizler bana dâvâlarınızı getiriyorsunuz. Olabilir ki biriniz delilini diğerinden daha tesirli anlatır da ben de dinlediğime göre onun lehine hüküm veririm...» (Buhârî, Mezâlim, 16; Müslim, Akdiye, 4)",
+                desc: "Mahkeme ve idarede zâhire göre hükmedildiğini, gaybı bilmenin beşeriyet sınırlarını aştığını ortaya koyar."
+            }
+        ],
+        fikir: [
+            {
+                author: "Ahmet Hâşim (O Belde)",
+                quote: "Sana yalnız bir ince tâze kadın\nBana yalnızca eski bir budala\nDiyen bugünkü beşer,\nBu sefîl iştihâ, bu kirli nazar,\nBulamaz sende, bende bir ma’nâ,",
+                comment: "Varlığı ve insanı kalbî, ruhî ve estetik derinliğinden soyutlayıp tenin kabuğuna, maddî menfaate ve süflî iştihalara hapseden sığ idraki \"beşer\" lafzıyla teşhir eder."
+            },
+            {
+                author: "Metin Eloğlu (Lokman Hekimin Sev Dediği)",
+                quote: "bu yürek seni seveceğini biliyordu herhalde\nbu kafa seni kuracağını seziyordu hanidir\nbire bin veren buğday\nelmadaki mayhoşluk\nhukuku beşer\ncincinli hamam\nçizmeli kedi\nsanki elleriyle komuşlar gibi\nikimizden bir işmar",
+                comment: "Tanzimat'tan bu yana dile ve cemiyete yerleşen \"hukuk-ı beşer\" (insan hakları) terkibinin halkın gündelik, somut ve fıtrî hayat unsurları arasındaki yerini sergiler."
+            },
+            {
+                author: "Cahit Zarifoğlu (Büyük Hayat)",
+                quote: "Tepeler arasına\nDemet demet iniyor çehreler\nAp ak yüzler kavisli kaşlar\nKalın dudakları beşerin\nÖpülen bir rüya katıyor içine",
+                comment: "İnsanın çehresindeki, tenindeki ve uzuvlarındaki cismanî çizgileri doğrudan beşeriyetin maddî varlığı üzerinden şiire taşır."
+            }
+        ]
+    },
+    {
         id: "futuhat",
         term: "Fütûhât",
         root: "ف - ت - ح (f-t-h)",
