@@ -75,11 +75,23 @@ const termsData = [
                 desc: "Tedbiri ve sebebi yerine getirmenin bizzat aklın mahiyetinden neşet ettiği Nebevî lisanla teyit edilmiştir."
             }
         ],
-        fikir: {
-            source: "İsmet Özel & Gevherî",
-            quote: "Gönlümüzdü nasıl olsa altın balıkların yüzdükleri göller\nNe olsa bunca turna başımızın üstünden uçtu\nPourtant, ömrümüz heder olmasın diye uğraşırken akıldan\nHeder olmayıp da ne olur ömür sorusu kaçtı\nSöz edilmedi soycak haçın üstüne aç doğuşumuzdan\nUnuttuk çiviyi avucumuza hangi sarıklılar çaktı.\n— İsmet Özel, John Maynard Keynes’ten Nefretimin Yirmi Sebebi\n\nyemek buldun mu ye dayak buldun mu kaç\nbiyos derlerse hayat logos derlerse akıl\nbunları sular seller gibi bilmeyi marifet sanma sakın\nmarifet aklın ne kadarı hayatın dahilinde\nbunu bilmek\nyahut keşfetmek hayatın\nhangi kısmı dolduruş ne kadarı akıldır\nhasılı neye olursa olsun akıl yormak\naklı takatten düşürmeye ister istemez varır\nhalbuki insanların çoğu cehennemlik\nyani dinç akıllıdır\n— İsmet Özel, Savaş Bitti\n\nGevherî bu nazma kâmil bakınca\nBilür ehli mâh-ı Sîni yakınca\nBâb-ı Humâyun’a tuğlar çıkınca\nAdûların aklı perîşan oldu\n— Gevherî",
-            note: "Modern iktisadî ve hesâbî aklın insanı dünyevî çarkın içinde heder olmaya sevk eden kofluğuna karşı nassın tayin ettiği hakikati; klasik nizamda ise devletin celâdeti karşısında adûnun nizamının perişan oluşunu tevsik eder."
-        }
+        fikir: [
+            {
+                author: "İsmet Özel (John Maynard Keynes’ten Nefretimin Yirmi Sebebi)",
+                quote: "Gönlümüzdü nasıl olsa altın balıkların yüzdükleri göller\nNe olsa bunca turna başımızın üstünden uçtu\nPourtant, ömrümüz heder olmasın diye uğraşırken akıldan\nHeder olmayıp da ne olur ömür sorusu kaçtı\nSöz edilmedi soycak haçın üstüne aç doğuşumuzdan\nUnuttuk çiviyi avucumuza hangi sarıklılar çaktı.",
+                comment: "Modern iktisadî aklın insanı kâr-zarar ve dünyevî emniyet hesaplarına hapsederek 'ömrü heder etmeme' telaşına düşürdüğünü, fakat insanı asıl varoluş gayesinden ('heder olmayıp da ne olur ömür?' sualinden) kopardığını ve ferdi kendi celladına dahi körleştiren bir zihnî teslimiyete sürüklediğini ihtar eder."
+            },
+            {
+                author: "İsmet Özel (Savaş Bitti)",
+                quote: "yemek buldun mu ye dayak buldun mu kaç\nbiyos derlerse hayat logos derlerse akıl\nbunları sular seller gibi bilmeyi marifet sanma sakın\nmarifet aklın ne kadarı hayatın dahilinde\nbunu bilmek\nyahut keşfetmek hayatın\nhangi kısmı dolduruş ne kadarı akıldır\nhasılı neye olursa olsun akıl yormak\naklı takatten düşürmeye ister istemez varır\nhalbuki insanların çoğu cehennemlik\nyani dinç akıllıdır",
+                comment: "Pozitivist terminolojiye ('biyos' ve 'logos') hapsolmuş bilgiciliği reddederek, aklı hakikat ve varoluş sancısından tecrit edip dünyevî çarkın içinde kurnazca ve diri tutan o hesâbî aklın insanı felâkete ('cehennemlik' olmaya) sevk eden kofluğunu beyan eder."
+            },
+            {
+                author: "Gevherî",
+                quote: "Gevherî bu nazma kâmil bakınca\nBilür ehli mâh-ı Sîni yakınca\nBâb-ı Humâyun’a tuğlar çıkınca\nAdûların aklı perîşan oldu",
+                comment: "Klasik Türk nizam ve gazâ telakkisinde devletin celâdeti ve tuğların dikilişi karşısında düşmanın (adûnun) kibrini ve kurduğu bütün hesâbî düzeni dağıtan dehşeti ortaya koyar."
+            }
+        ]
     },
     {
         id: "futuhat",
