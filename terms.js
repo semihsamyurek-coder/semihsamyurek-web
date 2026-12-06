@@ -49,7 +49,7 @@ const termsData = [
                 comment: "Halk irfanında adâletin zeval bulduğu vasatın, kurdun koyuna karıştığı bir anarşi ve zulüm düzeni olarak idrak edildiğini gösterir."
             },
             {
-                author: "İsmet Özel (Kalaşnikof)",
+                author: "İsmet Özel (Sebeb-i Telif)",
                 quote: "Yasa mı? Kimin için? Neyi berkitir yasa?\nİster gözünü oğuştur, istersen tetiği çek\nidam mangasındasın içinde yasa varsa.\nGirmem, girmedim mangalara\nYer etmedi adalet duygusu\niçimde benim\nçünkü ben\nömrümce adle boyun eğdim.",
                 comment: "Pozitif hukukun ve modern 'yasa' mekanizmasının yapay adâlet duygusuna karşı, mutlak hakikat olan 'adl'e boyun eğmeyi esas alan kurucu bir tavırdır."
             }
@@ -289,7 +289,7 @@ const termsData = [
         ],
         fikir: [
             {
-                author: "Mehmet Âkif Ersoy (Safahat)",
+                author: "Mehmet Âkif Ersoy (Vaiz Kürsüde)",
                 quote: "Çalış dedikçe şeriat, çalışmadın, durdun;\nOnun hesabına birçok hurafe uydurdun!\nBıraktın azmi, hayata tevekkül ettim dedin;\nİpince bir ipe bindin, mukadderatı yedin!",
                 comment: "Mehmet Âkif Ersoy, Safahat’ta tevekkülün tembellik ve atâlet kisvesi yapılmasına şiddetle çatarken, hakiki tevekkülü bizzat sa'y ve cehde rapteder."
             }
