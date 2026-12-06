@@ -82,7 +82,7 @@
 
         function renderList(filteredData = termsData) {
             const listEl = document.getElementById('termsList');
-            if (filteredData.length === 0) {
+            if (!filteredData || filteredData.length === 0) {
                 listEl.innerHTML = '<p class="text-xs text-stone-500 p-3">Kavram bulunamadı.</p>';
                 return;
             }
@@ -105,6 +105,56 @@
             renderList();
             const item = termsData.find(t => t.id === id);
             if (!item) return;
+
+            let quranHtml = '';
+            if (item.quran && item.quran.length > 0) {
+                quranHtml = `
+                    <div>
+                        <h3 class="text-xs uppercase font-mono tracking-widest text-amber-700 dark:text-amber-500 mb-3 font-semibold">Kur'ân-ı Kerîm'deki Yeri</h3>
+                        <div class="space-y-3">
+                            ${item.quran.map(q => `
+                                <div class="p-4 border border-stone-200 dark:border-stone-800 rounded-sm bg-stone-50/50 dark:bg-stone-900/30">
+                                    <div class="text-xs font-bold text-stone-800 dark:text-stone-200 mb-1">${q.title}</div>
+                                    <div class="text-sm text-amber-800 dark:text-amber-400 font-serif italic mb-2">${q.verse}</div>
+                                    <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">${q.desc}</p>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            }
+
+            let sunnahHtml = '';
+            if (item.sunnah && item.sunnah.length > 0) {
+                sunnahHtml = `
+                    <div>
+                        <h3 class="text-xs uppercase font-mono tracking-widest text-amber-700 dark:text-amber-500 mb-3 font-semibold">Sünnet-i Seniyye'deki Yeri</h3>
+                        <div class="space-y-3">
+                            ${item.sunnah.map(s => `
+                                <div class="p-4 border border-stone-200 dark:border-stone-800 rounded-sm bg-stone-50/50 dark:bg-stone-900/30">
+                                    <div class="text-xs font-bold text-stone-800 dark:text-stone-200 mb-1">${s.title}</div>
+                                    <div class="text-sm text-stone-800 dark:text-stone-200 font-serif mb-2 font-medium">${s.hadith}</div>
+                                    <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">${s.desc}</p>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            }
+
+            let fikirHtml = '';
+            if (item.fikir) {
+                fikirHtml = `
+                    <div class="border-t border-stone-200 dark:border-stone-800 pt-5 mt-6">
+                        <h3 class="text-xs uppercase font-mono tracking-widest text-amber-700 dark:text-amber-500 mb-2 font-semibold">Edebî / Fikrî Kullanım</h3>
+                        <div class="bg-amber-950/5 dark:bg-amber-950/20 border-l-2 border-amber-700 dark:border-amber-500 p-4 rounded-r-sm">
+                            <blockquote class="text-sm font-serif italic text-stone-800 dark:text-stone-200 whitespace-pre-line leading-relaxed mb-2">${item.fikir.quote}</blockquote>
+                            <div class="text-[11px] font-mono text-stone-500 text-right">— ${item.fikir.source}</div>
+                            <p class="text-xs text-stone-600 dark:text-stone-400 mt-2">${item.fikir.note}</p>
+                        </div>
+                    </div>
+                `;
+            }
 
             const detailEl = document.getElementById('termDetail');
             detailEl.innerHTML = `
@@ -133,42 +183,13 @@
                         <div class="text-sm leading-relaxed text-stone-800 dark:text-stone-200 space-y-3 font-serif whitespace-pre-line">${item.istilah}</div>
                     </div>
 
-                    <div>
-                        <h3 class="text-xs uppercase font-mono tracking-widest text-amber-700 dark:text-amber-500 mb-3 font-semibold">Kur'ân-ı Kerîm'deki Yeri</h3>
-                        <div class="space-y-3">
-                            ${item.quran.map(q => `
-                                <div class="p-4 border border-stone-200 dark:border-stone-800 rounded-sm bg-stone-50/50 dark:bg-stone-900/30">
-                                    <div class="text-xs font-bold text-stone-800 dark:text-stone-200 mb-1">${q.title}</div>
-                                    <div class="text-sm text-amber-800 dark:text-amber-400 font-serif italic mb-2">${q.verse}</div>
-                                    <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">${q.desc}</p>
-                                </div>
-                            `).join('')}
-                        </div>
-                    </div>
-
-                    <div>
-                        <h3 class="text-xs uppercase font-mono tracking-widest text-amber-700 dark:text-amber-500 mb-3 font-semibold">Sünnet-i Seniyye'deki Yeri</h3>
-                        <div class="space-y-3">
-                            ${item.sunnah.map(s => `
-                                <div class="p-4 border border-stone-200 dark:border-stone-800 rounded-sm bg-stone-50/50 dark:bg-stone-900/30">
-                                    <div class="text-xs font-bold text-stone-800 dark:text-stone-200 mb-1">${s.title}</div>
-                                    <div class="text-sm text-stone-800 dark:text-stone-200 font-serif mb-2 font-medium">${s.hadith}</div>
-                                    <p class="text-xs text-stone-600 dark:text-stone-400 leading-relaxed">${s.desc}</p>
-                                </div>
-                            `).join('')}
-                        </div>
-                    </div>
-
-${item.fikir ? `
-                    <div class="border-t border-stone-200 dark:border-stone-800 pt-5 mt-6">
-                        <h3 class="text-xs uppercase font-mono tracking-widest text-amber-700 dark:text-amber-500 mb-2 font-semibold">Edebî / Fikrî Kullanım</h3>
-                        <div class="bg-amber-950/5 dark:bg-amber-950/20 border-l-2 border-amber-700 dark:border-amber-500 p-4 rounded-r-sm">
-                            <blockquote class="text-sm font-serif italic text-stone-800 dark:text-stone-200 whitespace-pre-line leading-relaxed mb-2">${item.fikir.quote}</blockquote>
-                            <div class="text-[11px] font-mono text-stone-500 text-right">— ${item.fikir.source}</div>
-                            <p class="text-xs text-stone-600 dark:text-stone-400 mt-2">${item.fikir.note}</p>
-                        </div>
-                    </div>
-                    ` : ''}
+                    ${quranHtml}
+                    ${sunnahHtml}
+                    ${fikirHtml}
+                </div>
+            `;
+            lucide.createIcons();
+        }
 
         function filterTerms() {
             const query = document.getElementById('termSearch').value.toLowerCase();
@@ -190,10 +211,12 @@ ${item.fikir ? `
                 document.documentElement.classList.add('dark');
             }
             lucide.createIcons();
-            const hash = window.location.hash.replace('#', '');
-            const initialId = hash && termsData.some(t => t.id === hash) ? hash : termsData[0]?.id;
-            renderList();
-            if (initialId) selectTerm(initialId);
+            if (typeof termsData !== 'undefined' && termsData.length > 0) {
+                const hash = window.location.hash.replace('#', '');
+                const initialId = hash && termsData.some(t => t.id === hash) ? hash : termsData[0]?.id;
+                renderList();
+                if (initialId) selectTerm(initialId);
+            }
         };
     </script>
 </body>
