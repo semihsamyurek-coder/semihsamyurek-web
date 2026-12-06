@@ -160,7 +160,7 @@ const termsData = [
             }
         ]
     },
-    {
+{
         id: "cehalet",
         term: "Cehâlet",
         root: "ج - ه - ل (c-h-l)",
@@ -200,8 +200,33 @@ const termsData = [
         fikir: [
             {
                 author: "Yunus Emre",
-                quote: "Eger güher isterisen hıdmet eyle ‘âriflere\nCâhil bin söz söylerise ma’nîde miskâl olmaya\n\nDanışmanun câhili onamaz dervîşleri\nDervîşile danışman yavlak arışgan olur\n\nCâhildür ma‘nîden almaz oturur karârı gelmez\nÖlecegini hîç sanmaz yüz bin yıllık teşvîş ider\n\nBî-çâre Yûnus’un altûn sözini\nCâhile söylemen kızıl pûl eyler\n\nDünyâya gelen göçer bir bir şerbetin içer\nBu bir köpridür geçer câhiller anı bilmez\n\nHep gafletile gâfil gafleti n’ider ‘âkil\nBin söylesen key câhil ‘irfân yolına girmez",
-                comment: "Câhilin bin lakırdısının hakikat terazisinde miskal etmeyişini, dünyayı fâni bir köprü göremeyişini ve altın kelâmı pul eden idraksizliğini teşhir eder."
+                quote: "Eger güher isterisen hıdmet eyle ‘âriflere\nCâhil bin söz söylerise ma’nîde miskâl olmaya",
+                comment: "Câhilin söylediği bin lakırdının hakikat terazisinde tek bir miskal dahi kıymet taşımadığını, asıl cevherin irfan ehline hizmetle bulunacağını beyan eder."
+            },
+            {
+                author: "Yunus Emre",
+                quote: "Danışmanun câhili onamaz dervîşleri\nDervîşile danışman yavlak arışgan olur",
+                comment: "Aşktan ve mânevî tecrübeden nasipsiz ilim taslayanın dervişe şifa olamayacağını; hamlığın ve iddiacılığın kavgadan başka netice vermeyeceğini bildirir."
+            },
+            {
+                author: "Yunus Emre",
+                quote: "Câhildür ma‘nîden almaz oturur karârı gelmez\nÖlecegini hîç sanmaz yüz bin yıllık teşvîş ider",
+                comment: "Câhilin fıtrî mânâdan hisse alamayışını, ölüm gerçeğini unutup dünyada ebedî kalacakmış gibi yüz bin yıllık hırs ve teşviş içinde çırpınışını teşhir eder."
+            },
+            {
+                author: "Yunus Emre",
+                quote: "Bî-çâre Yûnus’un altûn sözini\nCâhile söylemen kızıl pûl eyler",
+                comment: "Hakikat sözünün kıymetini bilmeyen câhile sır verilmemesi gerektiğini, zira o idraksizliğin altın değerindeki kelâmı bakır pula çevireceğini ihtar eder."
+            },
+            {
+                author: "Yunus Emre",
+                quote: "Dünyâya gelen göçer bir bir şerbetin içer\nBu bir köpridür geçer câhiller anı bilmez",
+                comment: "Dünyanın âhirete açılan fâni bir köprü olduğunu ve her canlının eceli tadacağını idrak edememenin doğrudan câhillik olduğunu ortaya koyar."
+            },
+            {
+                author: "Yunus Emre",
+                quote: "Hep gafletile gâfil gafleti n’ider ‘âkil\nBin söylesen key câhil ‘irfân yolına girmez",
+                comment: "Akıl sahibinin gafletten sakındığını, lakin bin nasihat edilse dahi hakiki irfan yoluna girmemekte direnen ham ruhun cehalet içinde boğulduğunu sergiler."
             },
             {
                 author: "Mehmet Âkif Ersoy (Olmaz ya... Tabii...)",
