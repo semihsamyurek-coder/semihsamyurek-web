@@ -44,6 +44,44 @@ const termsData = [
         }
     },
     {
+        id: "akil",
+        term: "Akıl",
+        root: "ع - ق - ل (‘-k-l)",
+        category: "İdrak / İtikad",
+        summary: "İnsanı ilâhî hitaba muhatap ve mükellef kılan, nassa râm olmaya memur, hakkı bâtıldan ve hevesten ayıran fıtrî idrak nûrudur.",
+        lugat: "Arapça ‘-k-l (عقل) kökünden gelir. Lügatte bağlamak, zaptetmek, men ve muhafaza etmek, nefsin hevasına sed çekmek demektir. Devenin kaçmasını önleyen bacak kösteğine ‘ıkâl tesmiye edilmesi bu mânâdandır. İnsandaki bu melekeye akıl denilmesi, sahibini hilkate aykırı taşkınlıklardan, cehaletten ve helâkten alıkoyması sebebiyledir.",
+        istilah: `İnsanı ilâhî hitaba muhatap ve mükellef kılan, hakkı bâtıldan ayıran fıtrî idrak nûrudur.\n\nAydınlanma ve pozitivizmin aklı vahiyden kopararak hesapçı, faydacı ve maddeyi sömürme vasıtası kılan rasyonalizmine mukabil İslâm tefekküründe akıl; kalple irtibatlı, nassa râm olmaya ve haddini bilmeye memur bir idraktir. Kendi başına değer ve din ihdas eden müstakil bir ilâh değil; Cenâb-ı Hakk’ın afak ve enfüsteki delillerini fehmederek insanı tevhide, takvâya ve ubûdiyyete sevk eden vasıtadır.`,
+        quran: [
+            {
+                title: "Âyetleri Kavrama ve Hevayı Dizginleme",
+                verse: "«Şüphesiz yerde yürüyen canlıların Allah katında en kötüsü, akıllarını kullanmayan (lâ ya‘kılûn) o sağırlar ve dilsizlerdir.» (el-Enfâl 8/22)",
+                desc: "Bu hitap; aklı salt biyolojik bir zekâ olmaktan çıkarıp hakikati işitme, ikrar etme ve bâtıldan sakınma faaliyeti olarak tanzim eder."
+            },
+            {
+                title: "Âkıbeti İdrak Etme ve Hevesten Kurtulma",
+                verse: "«Dünya hayatı bir oyun ve eğlenceden başka bir şey değildir. Âhiret yurdu ise takvâ sahipleri için elbette daha hayırlıdır. Hâlâ akletmez misiniz (efelâ ta‘kılûn)?» (el-En‘âm 6/32)",
+                desc: "Aklın asıl vazifesinin, fâni olanın cazibesine aldanmayıp ebedî olanı kavramak ve tercihlerini buna göre tartmak olduğu beyan edilir."
+            }
+        ],
+        sunnah: [
+            {
+                title: "Teklifin ve Sorumluluğun Şartı",
+                hadith: "«Üç kişiden kalem kaldırılmıştır: Uyanıncaya kadar uyuyandan, bülûğa erinceye kadar çocuktan ve aklı başına gelinceye (iyileşinceye) kadar deliden.» (Ebû Dâvûd, Hudûd, 17; Tirmizî, Hudûd, 1)",
+                desc: "Bu nebevî hüküm; şer'î mükellefiyetin, cezanın ve ahlâkî mesuliyetin yegâne zeminini akıl sıhhati olarak vazetmiştir."
+            },
+            {
+                title: "Aklın Bağlama ve Tedbir Mahiyeti",
+                hadith: "Resûlullah (s.a.v.), aklın kök mânâsındaki zaptetme hakikatini devesini salan bedevîye hitabında bizzat aynı fiille beyan buyurmuştur: «İ‘kılhâ ve tevekkel (Onu bağla, sonra tevekkül et).» (Tirmizî, Kıyâme, 60)",
+                desc: "Tedbiri ve sebebi yerine getirmenin bizzat aklın mahiyetinden neşet ettiği Nebevî lisanla teyit edilmiştir."
+            }
+        ],
+        fikir: {
+            source: "İsmet Özel & Gevherî",
+            quote: "Pourtant, ömrümüz heder olmasın diye uğraşırken akıldan\nHeder olmayıp da ne olur ömür sorusu kaçtı\n— İsmet Özel, Bir Yusuf Masalı\n\nmarifet aklın ne kadarı hayatın dahilinde\nbunu bilmek\nyahut keşfetmek hayatın\nhangi kısmı dolduruş ne kadarı akıldır\n...halbuki insanların çoğu cehennemlik\nyani dinç akıllıdır\n— İsmet Özel, Bir Gece Rüyası\n\nBâb-ı Humâyun’a tuğlar çıkınca\nAdûların aklı perîşan oldu\n— Gevherî",
+            note: "Modern hesapçı rasyonalizmin insanı kofluğa ve heder olmaya sürükleyen yapısına karşı nassın hududunu; klasik nizamda ise devletin celâdeti karşısında adûnun hesâbî düzeninin dağılışını tevsik eder."
+        }
+    },
+    {
         id: "futuhat",
         term: "Fütûhât",
         root: "ف - ت - ح (f-t-h)",
