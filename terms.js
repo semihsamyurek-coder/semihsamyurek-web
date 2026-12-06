@@ -43,7 +43,7 @@ const termsData = [
             note: "Halk irfanında nizam ve harp ahlâkının özü sayılan adâlet; İsmet Özel'de pozitif kanunun yapay duygusunu aşarak mutlak nass ve 'adl' hakikatine râm olma tavrına dönüşür."
         }
     },
-    {
+{
         id: "akil",
         term: "Akıl",
         root: "ع - ق - ل (‘-k-l)",
@@ -77,8 +77,8 @@ const termsData = [
         ],
         fikir: {
             source: "İsmet Özel & Gevherî",
-            quote: "Pourtant, ömrümüz heder olmasın diye uğraşırken akıldan\nHeder olmayıp da ne olur ömür sorusu kaçtı\n— İsmet Özel, Bir Yusuf Masalı\n\nmarifet aklın ne kadarı hayatın dahilinde\nbunu bilmek\nyahut keşfetmek hayatın\nhangi kısmı dolduruş ne kadarı akıldır\n...halbuki insanların çoğu cehennemlik\nyani dinç akıllıdır\n— İsmet Özel, Bir Gece Rüyası\n\nBâb-ı Humâyun’a tuğlar çıkınca\nAdûların aklı perîşan oldu\n— Gevherî",
-            note: "Modern hesapçı rasyonalizmin insanı kofluğa ve heder olmaya sürükleyen yapısına karşı nassın hududunu; klasik nizamda ise devletin celâdeti karşısında adûnun hesâbî düzeninin dağılışını tevsik eder."
+            quote: "Gönlümüzdü nasıl olsa altın balıkların yüzdükleri göller\nNe olsa bunca turna başımızın üstünden uçtu\nPourtant, ömrümüz heder olmasın diye uğraşırken akıldan\nHeder olmayıp da ne olur ömür sorusu kaçtı\nSöz edilmedi soycak haçın üstüne aç doğuşumuzdan\nUnuttuk çiviyi avucumuza hangi sarıklılar çaktı.\n— İsmet Özel, John Maynard Keynes’ten Nefretimin Yirmi Sebebi\n\nyemek buldun mu ye dayak buldun mu kaç\nbiyos derlerse hayat logos derlerse akıl\nbunları sular seller gibi bilmeyi marifet sanma sakın\nmarifet aklın ne kadarı hayatın dahilinde\nbunu bilmek\nyahut keşfetmek hayatın\nhangi kısmı dolduruş ne kadarı akıldır\nhasılı neye olursa olsun akıl yormak\naklı takatten düşürmeye ister istemez varır\nhalbuki insanların çoğu cehennemlik\nyani dinç akıllıdır\n— İsmet Özel, Savaş Bitti\n\nGevherî bu nazma kâmil bakınca\nBilür ehli mâh-ı Sîni yakınca\nBâb-ı Humâyun’a tuğlar çıkınca\nAdûların aklı perîşan oldu\n— Gevherî",
+            note: "Modern iktisadî ve hesâbî aklın insanı dünyevî çarkın içinde heder olmaya sevk eden kofluğuna karşı nassın tayin ettiği hakikati; klasik nizamda ise devletin celâdeti karşısında adûnun nizamının perişan oluşunu tevsik eder."
         }
     },
     {
