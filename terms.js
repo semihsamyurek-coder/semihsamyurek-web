@@ -1,5 +1,48 @@
 // Istılahat Veri Tabanı
 const termsData = [
+  {
+        id: "adalet",
+        term: "Adâlet",
+        root: "ع - د - ل (‘-d-l)",
+        category: "Hukuk / Ahlâk",
+        summary: "Her hak sahibine hakkını eksiksiz vermek, her şeyi lâyık olduğu mevkiye koymak; idarede ve hükümde tarafgirlikten uzak mutlak hakkaniyet iradesidir.",
+        lugat: "Arapça ‘-d-l (عدل) kökünden gelir. Lügatte bir şeyi dengeli kılmak, eşit tutmak, doğru ve dürüst davranmak, haktan ve istikametten sapmamak mânâsındadır. Karşıtı cevr ve zulümdür. Nasslarda adâlet mânâsını pekiştiren diğer temel lafız ise kıst (hakkı tam vermek, paylaştırmada ve tartıda dürüst olmak) kavramıdır.",
+        istilah: `Her hak sahibine hakkını eksiksiz vermek, her şeyi lâyık olduğu ve bulunması gereken mevkiye koymaktır. Hukukta, idarede ve ahlâkta tarafgirlikten, heva ve hevesten uzak durarak mutlak hakkaniyetle hükmetme iradesidir.\n\nAdâlet; nizamın, mülkün ve fütûhâtın ruhudur. Kılıcın ve fethin meşruiyetini muhafaza eden, tebaayı bir arada tutan ve devleti ayakta tutan asıl zemin adâletin icrasıdır. Nitekim İslâm siyaset tefekküründe devletin bekâsı imandan ziyade adâlete raptedilmiş; "Mülk küfür ile pâyidâr olur, lâkin zulüm ile pâyidâr olmaz" esası benimsenmiştir. Ferdî sahada ise nefsin ifrat ve tefrit uçlarından sıyrılarak itidal ve istikamet dairesinde kalması ahlâkıdır.`,
+        quran: [
+            {
+                title: "Mutlak Emir ve Takvâya Yakınlık",
+                verse: "«Ey iman edenler! Allah için hakkı ayakta tutan, adâletle şahitlik eden kimseler olun. Bir topluluğa olan kininiz, sizi adâletten ayrılmaya sevk etmesin. Adâletli olun; bu, takvâya daha yakındır...» (el-Mâide 5/8)",
+                desc: "Bu hitap; adâletin zeminini hislerden, şahsî husumetlerden ve siyasî öfkelerden tamamen tenzih eder; düşmana karşı dahi olsa adaletten milim sapmamayı imanın ve takvânın şartı kılar."
+            },
+            {
+                title: "Emanet ve Hüküm Nizâmı",
+                verse: "«Şüphesiz Allah, emânetleri ehline vermenizi ve insanlar arasında hükmettiğiniz zaman adâletle hükmetmenizi emreder...» (en-Nisâ 4/58)",
+                desc: "İdarenin, hâkimiyetin ve liyakatin temelini çizen bu âyet-i kerîme; hüküm verme yetkisini keyfî tasarruflardan çıkarıp nesep, makam ve nüfuz farkı gözetmeksizin doğrudan doğruya adâlet emrine bağlar."
+            },
+            {
+                title: "Kâinat Nizamı ve Mizan (Kıst)",
+                verse: "«Göğü yükseltti ve mizanı (ölçü ve adâleti) koydu. Sakın tartıda taşkınlık edip ölçüyü bozmayın.» (er-Rahmân 55/7-8)",
+                desc: "Adâletin sırf beşerî bir uzlaşma değil, bizzat kâinatın hilkatindeki denge (mizan) ile irtibatlı olduğunu; teraziyi ve hakkı bozmanın hilkate isyan sayıldığını vazeder."
+            }
+        ],
+        sunnah: [
+            {
+                title: "İmtiyazı Reddeden Mutlak Eşitlik",
+                hadith: "«Sizden öncekiler, içlerinden soylu biri suç işlediğinde onu bırakır; zayıf ve kimsesiz biri suç işlediğinde ise ona cezayı tatbik ederlerdi de bu yüzden helâk oldular. Allah’a yemin ederim ki, Muhammed’in kızı Fâtıma dahi hırsızlık etseydi, muhakkak onun da elini keserdim!» (Buhârî, Hudûd, 12; Müslim, Hudûd, 8)",
+                desc: "Resûlullah (s.a.v.), şefaat ve imtiyaz talebini reddederek adâlette soy, nesep ve mevki ayrımının olamayacağını kat'î surette vazetmiştir."
+            },
+            {
+                title: "Âdil İdarecinin Mertebesi",
+                hadith: "«Kıyamet gününde hiçbir gölgenin bulunmadığı o dehşetli günde, Allah’ın arşının gölgesinde gölgelenecek yedi sınıf insandan ilki, âdil devlet reisi (imâm-ı âdil)dir.» (Buhârî, Ezân, 36; Müslim, Zekât, 91)",
+                desc: "Adâletle hükmetmenin, kamu hakkını ve halkın hukukunu gözetmenin mükâfatı bu Nebevî müjdeyle tescil olunmuştur."
+            }
+        ],
+        fikir: {
+            source: "Âşık Veysel, Âşık Ruhsatî & İsmet Özel",
+            quote: "Türkler haksız yere adam öldürmez\nBirgün Makarios mort olur gider\n— Âşık Veysel\n\nAdalet kalmadı hep zulüm doldu\nGeçti şu baharın gülleri soldu\nKoyun belli değil kurt belli değil\n— Âşık Ruhsatî\n\nYer etmedi adalet duygusu\niçimde benim\nçünkü ben\nömrümce adle boyun eğdim.\n— İsmet Özel, Kalaşnikof",
+            note: "Halk irfanında nizam ve harp ahlâkının özü sayılan adâlet; İsmet Özel'de pozitif kanunun yapay duygusunu aşarak mutlak nass ve 'adl' hakikatine râm olma tavrına dönüşür."
+        }
+    },
     {
         id: "tevekkul",
         term: "Tevekkül",
