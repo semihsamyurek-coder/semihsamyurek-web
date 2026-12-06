@@ -1,4 +1,4 @@
-// Istılahat Veri Tabanı (A'dan Z'ye Sıralı)
+// Istılahat Veri Tabanı
 const termsData = [
     {
         id: "adalet",
@@ -37,13 +37,25 @@ const termsData = [
                 desc: "Adâletle hükmetmenin, kamu hakkını ve halkın hukukunu gözetmenin mükâfatı bu Nebevî müjdeyle tescil olunmuştur."
             }
         ],
-        fikir: {
-            source: "Âşık Veysel, Âşık Ruhsatî & İsmet Özel",
-            quote: "Türkler haksız yere adam öldürmez\nBirgün Makarios mort olur gider\n— Âşık Veysel\n\nAdalet kalmadı hep zulüm doldu\nGeçti şu baharın gülleri soldu\nKoyun belli değil kurt belli değil\n— Âşık Ruhsatî\n\nYasa mı? Kimin için? Neyi berkitir yasa?\nİster gözünü oğuştur, istersen tetiği çek\nidam mangasındasın içinde yasa varsa.\nGirmem, girmedim mangalara\nYer etmedi adalet duygusu\niçimde benim\nçünkü ben\nömrümce adle boyun eğdim.\n— İsmet Özel, Kalaşnikof",
-            note: "Halk irfanında nizam ve harp ahlâkının özü sayılan adâlet; İsmet Özel'de pozitif kanunun yapay duygusunu aşarak mutlak nass ve 'adl' hakikatine râm olma tavrına dönüşür."
-        }
+        fikir: [
+            {
+                author: "Âşık Veysel Şatıroğlu",
+                quote: "İnsanlık kahretmiş sizden kaçıyor\nNefret kapıları size açıyor\nVicdan sizden çok uzaktan uçuyor\nZulüm var adalet nerd’olur gider\nSanki din adamı o alçak papaz\nBeladır dünyaya parmağı durmaz\nTürkler haksız yere adam öldürmez\nBirgün Makarios mort olur gider",
+                comment: "Türkün savaş ve nizam ahlâkında haksız yere kan dökmeme ilkesini doğrudan adâlet ve vicdan mefhumuna bağlar."
+            },
+            {
+                author: "Âşık Ruhsatî",
+                quote: "Adalet kalmadı hep zulüm doldu\nGeçti şu baharın gülleri soldu\nDünyanın gidişi acayip oldu\nKoyun belli değil kurt belli değil",
+                comment: "Halk irfanında adâletin zeval bulduğu vasatın, kurdun koyuna karıştığı bir anarşi ve zulüm düzeni olarak idrak edildiğini gösterir."
+            },
+            {
+                author: "İsmet Özel (Kalaşnikof)",
+                quote: "Yasa mı? Kimin için? Neyi berkitir yasa?\nİster gözünü oğuştur, istersen tetiği çek\nidam mangasındasın içinde yasa varsa.\nGirmem, girmedim mangalara\nYer etmedi adalet duygusu\niçimde benim\nçünkü ben\nömrümce adle boyun eğdim.",
+                comment: "Pozitif hukukun ve modern 'yasa' mekanizmasının yapay adâlet duygusuna karşı, mutlak hakikat olan 'adl'e boyun eğmeyi esas alan kurucu bir tavırdır."
+            }
+        ]
     },
-{
+    {
         id: "akil",
         term: "Akıl",
         root: "ع - ق - ل (‘-k-l)",
@@ -91,6 +103,7 @@ const termsData = [
                 quote: "Gevherî bu nazma kâmil bakınca\nBilür ehli mâh-ı Sîni yakınca\nBâb-ı Humâyun’a tuğlar çıkınca\nAdûların aklı perîşan oldu",
                 comment: "Klasik Türk nizam ve gazâ telakkisinde devletin celâdeti ve tuğların dikilişi karşısında düşmanın (adûnun) kibrini ve kurduğu bütün hesâbî düzeni dağıtan dehşeti ortaya koyar."
             }
+        ]
     },
     {
         id: "futuhat",
@@ -129,11 +142,13 @@ const termsData = [
                 desc: "Bu hadis-i şerif; fütûhât mefhumunu bizzat fethin ahlâkî ve siyasî gayesi kılmıştır."
             }
         ],
-        fikir: {
-            source: "Keşfî (1663 Uyvar Seferi Koçaklaması)",
-            quote: "Keşfî der ki hele düşman bozuldu\nNemçe Kralının bağrı ezildi\nFeth-i fütûh olup name yazıldı\nMüjde gelüb Sultan Mehemmed Hân’a",
-            note: "Uyvar Kalesi'nin fethi üzerine pâdişâha yazılan zafernâme geleneğinde, kazanılan büyük muzafferiyetin bizzat 'feth-i fütûh' (fetihler fethi) terkibiyle kaydedilişini gösterir."
-        }
+        fikir: [
+            {
+                author: "Keşfî (1663 Uyvar Seferi Koçaklaması)",
+                quote: "Keşfî der ki hele düşman bozuldu\nNemçe Kralının bağrı ezildi\nFeth-i fütûh olup name yazıldı\nMüjde gelüb Sultan Mehemmed Hân’a",
+                comment: "Uyvar Kalesi'nin fethi üzerine pâdişâha yazılan zafernâme ve fetihnâme geleneğinde, kazanılan büyük muzafferiyetin bizzat 'feth-i fütûh' (fetihler fethi) terkibiyle kaydedilişini gösterir."
+            }
+        ]
     },
     {
         id: "gaza",
@@ -167,11 +182,18 @@ const termsData = [
                 desc: "Gazâ mefhumunun temel ayaklarından biri olan uclarda nöbet tutma ve sınır muhafazasının fazileti bu nebevî müjdeyle tescil edilmiştir."
             }
         ],
-        fikir: {
-            source: "Klâsik Şiirimizden (Nef‘î & Taşlıcalı Yahyâ)",
-            quote: "Tîğine n’ola yemîn eylerse rûh-ı Murtazâ\nBir gazâ ettin ki hoşnûd eyledin Peygamber’i\n— Nef‘î\n\nGazâya saldı Mevlâmuz gürûh-ı ehl-i îmânı\nTalazlandırdı nusret yelleri deryâ-yı insânı\n— Taşlıcalı Yahyâ Bey",
-            note: "Gazânın şahsî bir cenk değil; Nebevî rızayı celbedecek ve müminler zümresini Mevlâ'nın sevk ettiği meşru bir dâvâ olduğunu tevsik eder."
-        }
+        fikir: [
+            {
+                author: "Nef‘î",
+                quote: "Tîğine n’ola yemîn eylerse rûh-ı Murtazâ\nBir gazâ ettin ki hoşnûd eyledin Peygamber’i",
+                comment: "Gazânın şahsî bir cenk değil; Hz. Ali’nin kılıcına yemin edeceği ve Resûlullah’ın rızasını celbedecek meşruiyette bir dâvâ olduğunu ortaya koyar."
+            },
+            {
+                author: "Taşlıcalı Yahyâ Bey (1566 Sigetvar Seferi Kasidesi)",
+                quote: "Gazâya saldı Mevlâmuz gürûh-ı ehl-i îmânı\nTalazlandırdı nusret yelleri deryâ-yı insânı",
+                comment: "Mevlâmız müminler zümresini gazâya sevk etti; zafer rüzgârları o insan deryasını dalgalandırdı."
+            }
+        ]
     },
     {
         id: "tevekkul",
@@ -215,10 +237,12 @@ const termsData = [
                 desc: "Hicret esnasında her türlü beşerî gizlilik, takip şaşırtma ve kılavuzluk tedbiri eksiksiz tatbik edildikten sonra, Sevr Mağarası'nın kapısında beşerî imkânların tükendiği anda Nebevî tavır tecelli etmiştir."
             }
         ],
-        fikir: {
-            source: "Mehmet Âkif Ersoy, Safahat",
-            quote: "Çalış dedikçe şeriat, çalışmadın, durdun;\nOnun hesabına birçok hurafe uydurdun!\nBıraktın azmi, hayata tevekkül ettim dedin;\nİpince bir ipe bindin, mukadderatı yedin!",
-            note: "Mehmet Âkif Ersoy, Safahat’ta tevekkülün tembellik ve atâlet kisvesi yapılmasına şiddetle çatarken, hakiki tevekkülü bizzat sa'y ve cehde rapteder."
-        }
+        fikir: [
+            {
+                author: "Mehmet Âkif Ersoy (Safahat)",
+                quote: "Çalış dedikçe şeriat, çalışmadın, durdun;\nOnun hesabına birçok hurafe uydurdun!\nBıraktın azmi, hayata tevekkül ettim dedin;\nİpince bir ipe bindin, mukadderatı yedin!",
+                comment: "Mehmet Âkif Ersoy, Safahat’ta tevekkülün tembellik ve atâlet kisvesi yapılmasına şiddetle çatarken, hakiki tevekkülü bizzat sa'y ve cehde rapteder."
+            }
+        ]
     }
 ];
